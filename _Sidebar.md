@@ -1,2 +1,2 @@
 # Wiki Sections
-- [Biomes]()
+- [Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes)
