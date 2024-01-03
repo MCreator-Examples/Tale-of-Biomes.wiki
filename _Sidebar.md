@@ -12,5 +12,5 @@
 # WIKI
 - [Home](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki)
 ### ELDENMOOR
-- [Dimension](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor)
+- [Dimension](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/%F0%9F%8C%8E-Eldenmoor)
 - [Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes)
