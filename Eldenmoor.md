@@ -3,13 +3,10 @@
 Eldenmoor is a dimension that the player enters after they kill a witch. 
 The dimension is an alternate universe similar to the overworld but with many different features and biomes.
   
-The dimension has been a major part of the modification since the beginning. 
-Though many different ecosystems are planned currently there are just plains and one forest type added.
+The dimension has been a major part of the modification since the beginning. Though many different ecosystems are planned currently there are just plains and one forest type added.
 
 # ⛰ BIOMES
-Each release there will be a few more [biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes) focused on part of the development cycle.
-Many biomes will have variants for that biome type, for example, flower plains, 
-flower shrub plains, grass plains, and grass shrub plains are all plains biomes.
+Each release there will be a few more [biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes) focused on part of the development cycle. Many biomes will have variants for that biome type, for example, flower plains, flower shrub plains, grass plains, and grass shrub plains are all plains biomes.
 
 ## PLAINS BIOMES
 (Current work in progress)
