@@ -114,6 +114,14 @@ These things may change over time as different priorities arise.
 # EFFECTS
 - [x] Eldenmoor Curse
 
+# ENTITIES
+- [ ] [PLAINS] [NUTERAL] - Bison
+- [ ] [PLAINS] [HOSTILE] - Coyote
+- [ ] [PLAINS] [PASSIVE] - Prairie Dog
+- [ ] [PIRUFF] [NUTERAL] - Slimethorn
+- [ ] [PIRUFF] [HOSTILE] - Woodward Worm
+- [ ] [PIRUFF] [PASSIVE / TAMEABLE] - Givenleaf
+
 # FEATURES
 - [x] [GENERATION] - Eldenmoor Cliffs Feature
 - [x] [ORE] - Clay Block Feature
