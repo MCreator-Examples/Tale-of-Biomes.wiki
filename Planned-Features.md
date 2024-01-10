@@ -13,6 +13,11 @@
 
 # CORE FEATURES
 > Core features are things with long-term plans that will be developed constantly or take a lot of time to introduce.
+- [ ] Thatch Mechanics
+  - [[Development]: Hay Mechanics #16](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/16)
+  - [[Development]: Animal Troughs #26](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/26)
+  - [[Development]: Hay Bales #27](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/27)
+  - [[Development]: Sickle, Scythe and Mower #28](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/28)
 - [ ] Dynamic Surface Paths
 - [ ] Advanced farming
 - [ ] Economy And Trading
@@ -22,7 +27,7 @@
 - [ ] Pollution and Ecosystems
 - [ ] Skill And Technology System
 - [ ] Settlement System
-- [ ] Thatch Mechanics
+
 
 # SIDE PROJECT PLANS
 > Minor projects that can most likely be fit into one or two videos. Also small ideas and features.
