@@ -1,5 +1,6 @@
 # OVERVIEW
 These things may change over time as different priorities arise.
+This is the general plans for things to be done before ALPHA RELEASE 1
 
 # BIOMES
 - [x] [PLAINS] - Flower Plains
