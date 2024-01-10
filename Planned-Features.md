@@ -1,4 +1,8 @@
-# BIOMES TYPES
+# ROAD MAP
+If you are looking for a [Road Map](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map) check out the road map wiki page for the mod.
+
+# PLANED FEATURES
+## BIOMES TYPES
 > Designing an entire biome type and its subtypes is a huge undertaking so it will take a ton of time to complete every one of these main types.
 > As a reference we are at episode 50 and I am only about 50% done with what I want to do for the plains biome subtypes.
 - [ ] Plains
@@ -11,7 +15,7 @@
 - [ ] Arctics
 - [ ] Oceans
 
-# CORE FEATURES
+## CORE FEATURES
 > Core features are things with long-term plans that will be developed constantly or take a lot of time to introduce.
 - [ ] Thatch Mechanics
   - [[Development]: Hay Mechanics #16](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/16)
@@ -19,6 +23,11 @@
   - [[Development]: Hay Bales #27](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/27)
   - [[Development]: Sickle, Scythe and Mower #28](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/28)
 - [ ] Dynamic Surface Paths
+- [ ] Variable Systems
+  - Variable Seasonal System
+  - Variable Temperature System
+  - Variable Weather System
+  - Variable Wind System
 - [ ] Advanced farming
 - [ ] Economy And Trading
 - [ ] Animals and Mobs
@@ -28,17 +37,17 @@
 - [ ] Skill And Technology System
 - [ ] Settlement System
 
-
-# SIDE PROJECT PLANS
+## SIDE PROJECT PLANS
 > Minor projects that can most likely be fit into one or two videos. Also small ideas and features.
+- [x] Saved Inventories
 - [ ] Wild Crops Plants
 - [ ] Fruit & Nut Trees
 - [ ] Automation
 - [ ] Unique Tools
 - [ ] More Weapons
-- [ ] Saved Inventories
 
-# CURRENT BIOME PLANS
+
+## CURRENT BIOME PLANS
 > Current biome ideas and features main goals before moving on to the next biome type.
 - [x] Biome Specific Flowers
 - [x] Shrubs
