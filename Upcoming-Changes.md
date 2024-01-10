@@ -1,5 +1,6 @@
 # SNAPSHOT 0.2.0-INDEV
 ### NEW
+- Added separate inventory support for Eldenmoor and other dimensions.
 - Added cliff generation to Eldenmoor
 - Added tag for plains biomes
 - Added tag for Piruff biomes
@@ -10,6 +11,7 @@
 - Cleaned up workspace folders
 - Renamed some elements to be more consistent.
 ### FIXES
+- Fixed type on the registry for large brick slab and stairs.
 - Fixed Phosphorite structures not generating properly. Huge thanks to SomeoneElse for the help.
 - Fixed both shrub blocks not generating properly.
 - Fixed shrub block placement condition issue.
