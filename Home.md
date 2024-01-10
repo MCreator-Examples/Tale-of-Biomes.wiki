@@ -9,3 +9,4 @@ Below are some pages where you can find more information about my plans.
 
 ## PAGES
 - [Planned Features](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Features)
+- [Road Map](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map)
