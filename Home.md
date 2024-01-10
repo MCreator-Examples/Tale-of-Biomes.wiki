@@ -8,3 +8,4 @@ This is a fun little project where I make an entire dimension with many biome en
 Below are some pages where you can find more information about my plans.
 
 ## PAGES
+- [Planned Features](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Features)
