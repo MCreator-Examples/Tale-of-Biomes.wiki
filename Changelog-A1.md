@@ -38,6 +38,7 @@
 - Added new straw resource
 - Added thatch blocks
 # R-0.2.0-INDEV
+- Added Kiln recipe
 - Added separate inventory support for Eldenmoor and other dimensions.
 - Added cliff generation to Eldenmoor
 - Added tag for plains biomes
