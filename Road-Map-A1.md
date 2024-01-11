@@ -7,8 +7,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [x] [PLAINS] - Flower Shrub Plains
 - [x] [PLAINS] - Grass Plains
 - [x] [PLAINS] - Grass Shrub Plains
-- [ ] [FOREST] - Piruff Forest
-- [ ] [FOREST] - Piruff Woods
+- [x] [FOREST] - Piruff Forest
+- [x] [FOREST] - Piruff Woods
 
 # BLOCKS
 ## CRAFTING
@@ -69,8 +69,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [x] [MIXED] [RESOURCE] - Cobbled Limestone
 - [x] [MIXED] [BUILDING] - Large Brick Button
 - [x] [MIXED] [BUILDING] - Large Brick Pressure Plate
-- [ ] [MIXED] [BUILDING] - Large Brick Slab
-- [ ] [MIXED] [BUILDING] - Large Brick Stairs
+- [x] [MIXED] [BUILDING] - Large Brick Slab
+- [x] [MIXED] [BUILDING] - Large Brick Stairs
 - [x] [MIXED] [BUILDING] - Large Brick Wall
 - [x] [MIXED] [BUILDING] - Large Bricks
 - [x] [MIXED] [RESOURCE] - Limestone
@@ -181,17 +181,17 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 
 # RECIPES
 - [x] [BLASTING] [ORE] - Phosphorite
-- [ ] [CRAFTING] [BUILDING] - Phosphorite Stone
-- [ ] [CRAFTING] [BUILDING] - Thatch Block
-- [ ] [CRAFTING] [BUILDING] - Thatch Stairs
-- [ ] [CRAFTING] [BUILDING] - Thatch Slab
+- [x] [CRAFTING] [BUILDING] - Phosphorite Stone
+- [x] [CRAFTING] [BUILDING] - Thatch Block
+- [x] [CRAFTING] [BUILDING] - Thatch Stairs
+- [x] [CRAFTING] [BUILDING] - Thatch Slab
 - [x] [CRAFTING] [ITEM] - Clay Block
 - [x] [CRAFTING] [ITEM] - Blue Aster Dye
 - [x] [CRAFTING] [ITEM] - Goldenrod Dye
 - [x] [CRAFTING] [ITEM] - Magenta Aster Dye
 - [x] [CRAFTING] [ITEM] - Purple Aster Dye
 - [x] [CRAFTING] [ITEM] - Wild Indigo Dye
-- [ ] [CRAFTING] [MACHINE] - Kiln
+- [x] [CRAFTING] [MACHINE] - Kiln
 - [ ] [CRAFTING] [SOIL] - Fertile Soil
 - [x] [CRAFTING] [STONE] - Brick Button
 - [x] [CRAFTING] [STONE] - Brick Pressure Plate
