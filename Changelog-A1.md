@@ -48,6 +48,7 @@
 - Added support so when the player sneaks when placing shrubs they will not spread.
 - Cleaned up workspace folders
 - Renamed some elements to be more consistent.
+- Optimized some procedures to run a bit more efficiently.
 - Optimized some tag elements to use a global variable.
 - Fixed Typo Large Birck Stairs
 - Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
