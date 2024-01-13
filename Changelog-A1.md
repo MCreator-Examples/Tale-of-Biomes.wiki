@@ -48,6 +48,7 @@
 - Added support so when the player sneaks when placing shrubs they will not spread.
 - Cleaned up workspace folders
 - Renamed some elements to be more consistent.
+- Fixed Typo Large Birck Stairs
 - Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
 - Fixed type on the registry for large brick slab and stairs.
 - Fixed Phosphorite structures not generating properly. Huge thanks to SomeoneElse for the help.
