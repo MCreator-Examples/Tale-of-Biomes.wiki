@@ -7,6 +7,8 @@ If you are looking for a [Road Map](https://github.com/MCreator-Examples/Tale-of
 > As a reference we are at episode 50 and I am only about 50% done with what I want to do for the plains biome subtypes.
 - [ ] Plains
 - [ ] Forests
+- [ ] Volcanic
+- [ ] Autumn
 - [ ] Mountains
 - [ ] Savanahs
 - [ ] Jungles
