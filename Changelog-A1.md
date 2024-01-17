@@ -38,6 +38,8 @@
 - Added new straw resource
 - Added thatch blocks
 # R-0.2.0-INDEV
+- Added a variable seasons and season temperature system.
+- Added the Season Device item to show what season and provide season information.
 - Added Kiln, Phosphorite Stone, Thatch Block, Thatch Stairs, and Thatch Slab recipes
 - Added separate inventory support for Eldenmoor and other dimensions.
 - Added cliff generation to Eldenmoor
@@ -50,6 +52,7 @@
 - Renamed some elements to be more consistent.
 - Optimized some procedures to run a bit more efficiently.
 - Optimized some tag elements to use a global variable.
+- Fixed grass plains generating flowers from grass growth.
 - Fixed Typo Large Birck Stairs
 - Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
 - Fixed type on the registry for large brick slab and stairs.
