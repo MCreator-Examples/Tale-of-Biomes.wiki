@@ -1,4 +1,34 @@
+# R-0.2.0-INDEV
+### ADDED
+- Added a variable seasons and season temperature system.
+- Added the Season Device item to show what season and provide season information.
+- Added Kiln, Phosphorite Stone, Thatch Block, Thatch Stairs, and Thatch Slab recipes
+- Added separate inventory support for Eldenmoor and other dimensions.
+- Added cliff generation to Eldenmoor
+- Added tag for plains biomes
+- Added tag for Piruff biomes
+- Added tag for all Eldenmoor biomes
+- Added new tall grass features
+- Added support so when the player sneaks when placing shrubs they will not spread.
+### OPTIMIZATIONS
+- Cleaned up workspace folders
+- Renamed some elements to be more consistent.
+- Optimized some procedures to run a bit more efficiently.
+- Optimized some tag elements to use a global variable.
+### FIXES
+- Fixed season starting on day 2 of spring.
+- Fixed lore and action bar text for the Season Device.
+- Fixed grass plains generating flowers from grass growth.
+- Fixed Typo Large Birck Stairs
+- Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
+- Fixed type on the registry for large brick slab and stairs.
+- Fixed Phosphorite structures not generating properly. Huge thanks to SomeoneElse for the help.
+- Fixed both shrub blocks not generating properly.
+- Fixed shrub block placement condition issue.
+- Fixed the lack of restriction for growth for shrub blocks.
+- Fixed tall grass dropping wheat seeds, they now drop rice seeds.
 # R-0.1.0-INDEV
+### ADDED
 - Added dimension
 - Added dirt and grass blocks
 - Added grass mechanics
@@ -37,27 +67,3 @@
 - Added renewable tall grass mechanics
 - Added new straw resource
 - Added thatch blocks
-# R-0.2.0-INDEV
-- Added a variable seasons and season temperature system.
-- Added the Season Device item to show what season and provide season information.
-- Added Kiln, Phosphorite Stone, Thatch Block, Thatch Stairs, and Thatch Slab recipes
-- Added separate inventory support for Eldenmoor and other dimensions.
-- Added cliff generation to Eldenmoor
-- Added tag for plains biomes
-- Added tag for Piruff biomes
-- Added tag for all Eldenmoor biomes
-- Added new tall grass features
-- Added support so when the player sneaks when placing shrubs they will not spread.
-- Cleaned up workspace folders
-- Renamed some elements to be more consistent.
-- Optimized some procedures to run a bit more efficiently.
-- Optimized some tag elements to use a global variable.
-- Fixed grass plains generating flowers from grass growth.
-- Fixed Typo Large Birck Stairs
-- Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
-- Fixed type on the registry for large brick slab and stairs.
-- Fixed Phosphorite structures not generating properly. Huge thanks to SomeoneElse for the help.
-- Fixed both shrub blocks not generating properly.
-- Fixed shrub block placement condition issue.
-- Fixed the lack of restriction for growth for shrub blocks.
-- Fixed tall grass dropping wheat seeds, they now drop rice seeds.
