@@ -1,5 +1,11 @@
 # R-0.2.0-INDEV
 ### ADDED
+- Added a creative tab for tools and decorations.
+- Added world variable based on wind speed, direction and temperature.
+- Added season items which can display the season in the dimension.
+- Added world variable based on seasons and season temperature.
+- Added custom tool decor blocks
+- Added custom beds
 - Added Hanging and Ground Lanterns
 - Added variable seasons and season temperature system.
 - Added the Season Device item to show what season and provide season information.
@@ -28,6 +34,7 @@
 - Fixed shrub block placement condition issue.
 - Fixed the lack of restriction for growth for shrub blocks.
 - Fixed tall grass dropping wheat seeds, they now drop rice seeds.
+- Fixed possible issue with Piruff floating.
 ### NOTES
 - Lanterns turn on and off based on the "startTime" and "endTime".
 - Lanterns can be set by right-clicking or shift + right-clicking
