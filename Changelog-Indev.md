@@ -1,6 +1,6 @@
 # R-0.2.0-INDEV
 ### ADDED
-- Added a creative tab for tools and decorations.
+- Added a creative tab for blocks, resources, tools and decorations.
 - Added world variable based on wind speed, direction and temperature.
 - Added season items which can display the season in the dimension.
 - Added world variable based on seasons and season temperature.
