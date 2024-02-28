@@ -1,3 +1,14 @@
+# R-0.3.0-INDEV
+### ADDED
+- Added world variable based on wind direction, speed and temperature.
+- Added new Piruff tree structures.
+- Added Piruff vine block.
+- Added moss block and moss carpet.
+- Added Piruff saplings.
+
+### CHANGES
+- Changed textures for rice crops.
+
 # R-0.2.0-INDEV
 ### ADDED
 - Added a creative tab for blocks, resources, tools and decorations.
