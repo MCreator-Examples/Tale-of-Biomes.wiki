@@ -1,3 +1,6 @@
+# R-0.4.0-INDEV
+### ADDED
+
 # R-0.3.0-INDEV
 ### ADDED
 - Added world variable based on wind direction, speed and temperature.
@@ -5,7 +8,9 @@
 - Added Piruff vine block.
 - Added moss block and moss carpet.
 - Added Piruff saplings.
-
+- Added Solar Panel Block
+- Added Copper Cables
+- Added Battery Block
 ### CHANGES
 - Changed textures for rice crops.
 
@@ -49,6 +54,7 @@
 ### NOTES
 - Lanterns turn on and off based on the "startTime" and "endTime".
 - Lanterns can be set by right-clicking or shift + right-clicking
+
 # R-0.1.0-INDEV
 ### ADDED
 - Added dimension
