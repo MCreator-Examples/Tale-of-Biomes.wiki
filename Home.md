@@ -9,6 +9,7 @@ Below are some pages where you can find more information about my plans.
 
 
 # 🧪 DEVELOPMENT
+- [Snapshot Release Summaries](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Snapshot-Release-Summaries)
 - [Projects](https://github.com/orgs/MCreator-Examples/projects/8)
 - [Planned Features](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Features)
 
