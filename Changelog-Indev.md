@@ -1,6 +1,10 @@
 # R-0.4.0-INDEV
 ### ADDED
 
+# R-0.3.1-INDEV
+- Fixed critical issues with Gradle not loading properly after setting up GitHub files.
+- The issue was fixed by removing files imported from GitHub and then copying over files I backed up from R-0.3.0-INDEV.
+
 # R-0.3.0-INDEV
 ### ADDED
 - Added world variable based on wind direction, speed and temperature.
