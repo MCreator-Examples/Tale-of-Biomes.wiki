@@ -1,5 +1,7 @@
 # R-0.4.0-INDEV
-### ADDED
+### FIXES
+- [#40] Fixed issue where beds could remove blocks when the player was facing south.
+- [#41] Fixed issue where player sleeping in custom bed in custom dimension would not set the world time.
 
 # R-0.3.1-INDEV
 - Fixed critical issues with Gradle not loading properly after setting up GitHub files.
