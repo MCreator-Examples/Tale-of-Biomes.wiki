@@ -36,7 +36,7 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] [Coyote](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/48)
 - [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
 - [ ] [Mower](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/45)
-- [ ] Prairie Dog - [PLAINS] [PASSIVE]
+- [ ] [Prairie Dog](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/49)
 ### STRUCTURES
 - [ ] Coyote Dens - [PLAINS] [SPAWNER]
 - [ ] Prairie Dog Burrow - [PLAINS] [SPAWNER]
