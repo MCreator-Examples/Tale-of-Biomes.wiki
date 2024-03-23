@@ -29,20 +29,24 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 ### BLOCKS
 - [ ] Cobblestone
 - [ ] Dirt Paths
+- [ ] [Hay Bales](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/27)
 ### ENTITIES
+- [ ] [Animal Troughs](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/26)
 - [ ] Bison - [PLAINS] [NUTERAL]
 - [ ] Coyote - [PLAINS] [HOSTILE]
+- [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
+- [ ] Givenleaf - [PIRUFF] [PASSIVE / TAMEABLE]
+- [ ] [Mower](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/45)
 - [ ] Prairie Dog - [PLAINS] [PASSIVE]
 - [ ] Slimethorn - [PIRUFF] [NUTERAL]
 - [ ] Woodward Worm - [PIRUFF] [HOSTILE]
-- [ ] Givenleaf - [PIRUFF] [PASSIVE / TAMEABLE]
 ### STRUCTURES
 - [ ] Coyote Dens - [PLAINS] [SPAWNER]
 - [ ] Prairie Dog Burrow - [PLAINS] [SPAWNER]
 - [ ] [Settlements](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/33)
 - [ ] Thatch Houses - [PLAINS & PIRUFF] [STRUCTURE]
-
-
+### ITEMS
+- [ ] [Scythe](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/44)
 ### MECHANICS
 - [ ] [Dynamic Dirt Paths](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/42)
 - [ ] [Temperature System](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/15)
