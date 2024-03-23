@@ -33,7 +33,7 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 ### ENTITIES
 - [ ] [Animal Troughs](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/26)
 - [ ] [Bison](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/47)
-- [ ] Coyote - [PLAINS] [HOSTILE]
+- [ ] [Coyote](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/48)
 - [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
 - [ ] [Mower](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/45)
 - [ ] Prairie Dog - [PLAINS] [PASSIVE]
