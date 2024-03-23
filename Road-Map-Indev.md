@@ -32,7 +32,7 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] [Hay Bales](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/27)
 ### ENTITIES
 - [ ] [Animal Troughs](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/26)
-- [ ] Bison - [PLAINS] [NUTERAL]
+- [ ] [Bison](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/47)
 - [ ] Coyote - [PLAINS] [HOSTILE]
 - [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
 - [ ] Givenleaf - [PIRUFF] [PASSIVE / TAMEABLE]
