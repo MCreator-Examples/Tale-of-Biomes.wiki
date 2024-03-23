@@ -35,11 +35,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] [Bison](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/47)
 - [ ] Coyote - [PLAINS] [HOSTILE]
 - [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
-- [ ] Givenleaf - [PIRUFF] [PASSIVE / TAMEABLE]
 - [ ] [Mower](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/45)
 - [ ] Prairie Dog - [PLAINS] [PASSIVE]
-- [ ] Slimethorn - [PIRUFF] [NUTERAL]
-- [ ] Woodward Worm - [PIRUFF] [HOSTILE]
 ### STRUCTURES
 - [ ] Coyote Dens - [PLAINS] [SPAWNER]
 - [ ] Prairie Dog Burrow - [PLAINS] [SPAWNER]
