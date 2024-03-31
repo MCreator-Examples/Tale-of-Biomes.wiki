@@ -21,7 +21,7 @@ Below are some pages where you can find more information about my plans.
 ### 🧪 INDEV
 - 📋 [CHANGES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelog-Indev)
 - 📈 [ROAD MAP](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map-Indev)
-- 📁 [RELEASES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Releases-Indev)
+- 📁 [RELEASES](https://github.com/MCreator-Examples/Tale-of-Biomes/releases)
 
 # 🔗 RELATED
 - [MCreator Page](https://mcreator.net/modification/102925/tale-biomes)
