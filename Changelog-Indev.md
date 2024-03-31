@@ -3,13 +3,11 @@
 - Added a new drill block that uses Forge Energy.
 - Added new blocks called Marble, Polished Marble, Cobbled Marble, and Mossy Cobbled Marble.
 - Added a new food called Ghost Berries which turns you invisible when you eat them.
-- Added berry bush that spawns in the Piruff biome called Ghost Berry Bush
-- Added Recipe Helper for the Basic Tool Table
+- Added berry bush that spawns in the Piruff biome called Ghost Berry Bush.
+- Added Recipe Helper for the Basic Tool Table.
 ### FIXES
 - [#40] Fixed issue where beds could remove blocks when the player was facing south.
 - [#41] Fixed issue where player sleeping in custom bed in custom dimension would not set the world time.
-
-# R-0.3.1-INDEV
 - Fixed critical issues with Gradle not loading properly after setting up GitHub files.
 - The issue was fixed by removing files imported from GitHub and then copying over files I backed up from R-0.3.0-INDEV.
 
@@ -20,9 +18,9 @@
 - Added Piruff vine block.
 - Added moss block and moss carpet.
 - Added Piruff saplings.
-- Added Solar Panel Block
-- Added Copper Cables
-- Added Battery Block
+- Added Solar Panel Block.
+- Added Copper Cables.
+- Added Battery Block.
 ### CHANGES
 - Changed textures for rice crops.
 
@@ -32,21 +30,21 @@
 - Added world variable based on wind speed, direction and temperature.
 - Added season items which can display the season in the dimension.
 - Added world variable based on seasons and season temperature.
-- Added custom tool decor blocks
-- Added custom beds
-- Added Hanging and Ground Lanterns
+- Added custom tool decor blocks.
+- Added custom beds.
+- Added Hanging and Ground Lanterns.
 - Added variable seasons and season temperature system.
 - Added the Season Device item to show what season and provide season information.
-- Added Kiln, Phosphorite Stone, Thatch Block, Thatch Stairs, and Thatch Slab recipes
+- Added Kiln, Phosphorite Stone, Thatch Block, Thatch Stairs, and Thatch Slab recipes.
 - Added separate inventory support for Eldenmoor and other dimensions.
-- Added cliff generation to Eldenmoor
-- Added tag for plains biomes
-- Added tag for Piruff biomes
-- Added tag for all Eldenmoor biomes
-- Added new tall grass features
+- Added cliff generation to Eldenmoor.
+- Added tag for plains biomes.
+- Added tag for Piruff biomes.
+- Added tag for all Eldenmoor biomes.
+- Added new tall grass features.
 - Added support so when the player sneaks when placing shrubs they will not spread.
 ### OPTIMIZATIONS
-- Cleaned up workspace folders
+- Cleaned up workspace folders.
 - Renamed some elements to be more consistent.
 - Optimized some procedures to run a bit more efficiently.
 - Optimized some tag elements to use a global variable.
@@ -54,8 +52,8 @@
 - Fixed season starting on day 2 of spring.
 - Fixed lore and action bar text for the Season Device.
 - Fixed grass plains generating flowers from grass growth.
-- Fixed Typo Large Birck Stairs
-- Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1
+- Fixed Typo Large Birck Stairs.
+- Fixed issue with tags not generating 'minecraft:air' in tag names in 2023.4 1.20.1.
 - Fixed type on the registry for large brick slab and stairs.
 - Fixed Phosphorite structures not generating properly. Huge thanks to SomeoneElse for the help.
 - Fixed both shrub blocks not generating properly.
@@ -65,45 +63,45 @@
 - Fixed possible issue with Piruff floating.
 ### NOTES
 - Lanterns turn on and off based on the "startTime" and "endTime".
-- Lanterns can be set by right-clicking or shift + right-clicking
+- Lanterns can be set by right-clicking or shift + right-clicking.
 
 # R-0.1.0-INDEV
 ### ADDED
-- Added dimension
-- Added dirt and grass blocks
-- Added grass mechanics
-- Added aster flowers
-- Added goldenrod flower
-- Added wild indigo flower
-- Added sand and stone blocks
-- Added fertile soil
-- Added grassland biomes
-- Added grassland features
-- Added grassland shrub biomes
+- Added dimension.
+- Added dirt and grass blocks.
+- Added grass mechanics.
+- Added aster flowers.
+- Added goldenrod flower.
+- Added wild indigo flower.
+- Added sand and stone blocks.
+- Added fertile soil.
+- Added grassland biomes.
+- Added grassland features.
+- Added grassland shrub biomes.
 - Added flower grassland biome variants.
-- Added pure coal ore
-- Added silk touch and sticks to bushes
-- Added gravel and crystal
-- Added water crystal generation
-- Added water crystal gem resource
-- Added water crystal tools
-- Added piruff logs and leaves
-- Added piruff trees
-- Added piruff forests
-- Added crop weeds
-- Added weeds and rock mechanics for crops
-- Added clay and bricks
-- Added soil mixture mechanics
-- Added soil pH level and fertility mechanics
-- Added limestone, cobbled limestone, and quicklime blocks
-- Added kiln multi-structure crafting station
-- Added kiln temperature mechanics
-- Added rice crop stages
-- Added basic rice crop mechanics
-- Added rice seeds
-- Added tilled soil correction, now can be waterlogged for rice crops
-- Added piruff wood set
-- Added cut grass mechanics
-- Added renewable tall grass mechanics
-- Added new straw resource
-- Added thatch blocks
+- Added pure coal ore.
+- Added silk touch and sticks to bushes.
+- Added gravel and crystal.
+- Added water crystal generation.
+- Added water crystal gem resource.
+- Added water crystal tools.
+- Added piruff logs and leaves.
+- Added piruff trees.
+- Added piruff forests.
+- Added crop weeds.
+- Added weeds and rock mechanics for crops.
+- Added clay and bricks.
+- Added soil mixture mechanics.
+- Added soil pH level and fertility mechanics.
+- Added limestone, cobbled limestone, and quicklime blocks.
+- Added kiln multi-structure crafting station.
+- Added kiln temperature mechanics.
+- Added rice crop stages.
+- Added basic rice crop mechanics.
+- Added rice seeds.
+- Added tilled soil correction, now can be waterlogged for rice crops.
+- Added piruff wood set.
+- Added cut grass mechanics.
+- Added renewable tall grass mechanics.
+- Added new straw resource.
+- Added thatch blocks.
