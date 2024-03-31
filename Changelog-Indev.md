@@ -1,5 +1,6 @@
 # R-0.4.0-INDEV
 ### ADDED
+- Added a new drill block that uses Forge Energy.
 - Added new blocks called Marble, Polished Marble, Cobbled Marble, and Mossy Cobbled Marble.
 - Added a new food called Ghost Berries which turns you invisible when you eat them.
 - Added berry bush that spawns in the Piruff biome called Ghost Berry Bush
