@@ -1,7 +1,11 @@
-## Snapshot 1: (Jan 1, 2024)
-Added most of the features we worked on at the beginning of the lore series.
-## Snapshot 2: (Feb 3, 2024)
-Fixes several issues, and adds new features, both ongoing projects and things we have done in the lore series. 
-Made several optimizations to the mod and its source code.
-## Snapshot 3: (Mar 4, 2024)
-Started to add Forge Energy to the modification, also huge improvements on the Piruff biome tree structures.
+# Indev 0.1.0 Snapshot (Jan 1, 2024)
+The update brings a wealth of new content and mechanics to enrich gameplay. It introduces a new dimension alongside dirt and grass blocks, diverse flora such as aster, goldenrod, and wild indigo, and various terrain features including sand, stone, and fertile soil. Players can now explore grassland biomes, shrub variants, and encounter piruff trees and forests. Additionally, there are additions to resource gathering with pure coal ore, silk touch for bushes, and crystals, alongside agricultural expansions like rice crops and crop weeds. Crafting enthusiasts will appreciate new building materials like clay, bricks, and thatch blocks, as well as the introduction of the kiln multi-structure crafting station. Overall, these additions enhance the game's depth and offer players exciting new avenues for exploration and creativity.
+
+# Indev 0.2.0 Snapshot (Feb 3, 2024)
+In the latest update, several features and optimizations have been implemented in the game. Notable additions include a creative tab for various blocks, resources, tools, and decorations, as well as world variables like wind speed, direction, temperature, and season-based elements. Custom tool decor blocks, beds, hanging and ground lanterns, and a system for variable seasons and temperature have been incorporated. Additionally, new recipes for items like Kiln and Phosphorite Stone have been introduced, along with support for separate inventories in different dimensions. Fixes have been made for issues like season starting inaccuracies, incorrect block generation, and typo corrections. Lantern functionality has been improved to turn on and off based on specific times and can be set with right-click or shift + right-click actions.
+
+# Indev 0.3.0 Snapshot (Mar 4, 2024)
+In the latest update, several new features have been introduced to the game: a dynamic world variable influenced by wind direction, speed, and temperature; new Piruff tree structures and vine blocks; the addition of moss blocks, moss carpets, and Piruff saplings; the inclusion of solar panel blocks, copper cables, and battery blocks; and updated textures for rice crops. These additions expand gameplay possibilities and enhance the overall experience for players.
+
+# Indev 0.4.0 Snapshot (April 1, 2024)
+In this update, a new drill block has been added, now powered by Forge Energy. Alongside, new marble-themed blocks, including Marble, Polished Marble, Cobbled Marble, and Mossy Cobbled Marble, have been introduced. Ghost Berries, a new food item granting invisibility upon consumption, and Ghost Berry Bushes, found in the Piruff biome, have been added. Additionally, a Recipe Helper for the Basic Tool Table has been implemented. Bug fixes include addressing issues with beds causing block removal when facing south and player sleep not affecting world time in custom dimensions. Critical issues with Gradle loading have been resolved by adjusting GitHub files and reverting to backed-up files from a previous version. This will most likely be the last Forge version as MCreator's update is soon to be released for NeoForge.
