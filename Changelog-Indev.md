@@ -1,4 +1,9 @@
 # R-0.4.0-INDEV
+### ADDED
+- Added new blocks called Marble, Polished Marble, Cobbled Marble, and Mossy Cobbled Marble.
+- Added a new food called Ghost Berries which turns you invisible when you eat them.
+- Added berry bush that spawns in the Piruff biome called Ghost Berry Bush
+- Added Recipe Helper for the Basic Tool Table
 ### FIXES
 - [#40] Fixed issue where beds could remove blocks when the player was facing south.
 - [#41] Fixed issue where player sleeping in custom bed in custom dimension would not set the world time.
