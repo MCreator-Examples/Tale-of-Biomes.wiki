@@ -1,3 +1,27 @@
+# UPCOMING
+### ADDED
+- Added buttons for marble.
+- Added marble, cobbled marble, mossy cobbled marble, and polished marble.
+- Added pressure plates for marble.
+- Added slabs for all marble variants.
+- Added stairs for all marble variants.
+- Added support for world temperature for the Season Device.
+- Added support for world wind speed for the Season Device.
+- Added temperature function.
+- Added /tob command to help with function script.
+- Added walls for all marble variants.
+- Added weather temperature.
+### REMOVED
+- Removed the temperature overlay.
+### CHANGES
+- Temperature procedures no longer run on world or player tick updates.
+- Temperature procedures run every tick via the "minecraft:tick" function tag.
+- The temperature script now runs as a function.
+### FIXES
+- Fixed temperature system.
+### NOTES
+- Temperature mechanics have been corrected see [this wiki page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Temperature) for more details.
+
 # R-0.4.0-INDEV
 ### ADDED
 - Added a new drill block that uses Forge Energy.
