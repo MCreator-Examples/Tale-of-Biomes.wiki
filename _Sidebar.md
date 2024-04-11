@@ -1,6 +1,9 @@
 # WIKI
 - [Home](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki)
 
+# MECHANICS
+- 🔥 [Temperature](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Temperature)
+
 # ELDENMOOR
 - [⛰ Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes)
 - [🧱 Blocks](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Blocks)
