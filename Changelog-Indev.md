@@ -1,5 +1,6 @@
 # UPCOMING
 ### ADDED
+- Added remainder of the marble blocks.
 - Added new stone materials for basalt, marble, and shale.
 - Added new stone materials have the following subtypes, cobbled, mossy cobbled, polished and raw.
 - Added additional stone subtype to shale for fossils though only a full block.
