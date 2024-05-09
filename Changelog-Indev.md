@@ -1,16 +1,19 @@
 # UPCOMING
 ### ADDED
-- Added buttons for marble.
-- Added marble, cobbled marble, mossy cobbled marble, and polished marble.
-- Added pressure plates for marble.
-- Added slabs for all marble variants.
-- Added stairs for all marble variants.
+- Added new stone materials for basalt, marble, and shale.
+- Added new stone materials have the following subtypes, cobbled, mossy cobbled, polished and raw.
+- Added additional stone subtype to shale for fossils though only a full block.
+- Added buttons for raw basalt, marble and shale subtypes.
+- Added pressure plates for raw basalt, marble and shale.
+- Added slabs for raw basalt, marble and shale subtypes.
+- Added stairs for raw basalt, marble and shale subtypes.
+- Added walls for raw basalt, marble and shale subtypes.
+- Added the basic stone table with recipes for marble, basalt and shale will be added at a later date.
+- Added /tob command to help with function script.
 - Added support for world temperature for the Season Device.
 - Added support for world wind speed for the Season Device.
-- Added temperature function.
-- Added /tob command to help with function script.
-- Added walls for all marble variants.
 - Added weather temperature.
+- Added temperature function.
 ### REMOVED
 - Removed the temperature overlay.
 ### CHANGES
