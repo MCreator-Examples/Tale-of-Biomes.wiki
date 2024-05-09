@@ -1,4 +1,7 @@
 # UPCOMING
+Stay tuned!
+
+# R-0.5.0-INDEV
 ### ADDED
 - Added remainder of the marble blocks.
 - Added new stone materials for basalt, marble, and shale.
