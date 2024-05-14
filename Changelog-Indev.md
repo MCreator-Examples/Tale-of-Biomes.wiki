@@ -1,6 +1,9 @@
 # UPCOMING
-Stay tuned!
-
+### CHANGES
+- Ported to MCreator 2024.1
+- Ported to NeoForge API for 1.20.1
+### ISSUES
+- Currently no known issues with the migration to report.
 # R-0.5.0-INDEV
 ### ADDED
 - Added remainder of the marble blocks.
