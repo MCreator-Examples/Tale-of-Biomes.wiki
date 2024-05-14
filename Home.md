@@ -9,7 +9,7 @@ Below are some pages where you can find more information about my plans.
 
 # Branch Information
 See this page for more information about branches.
-- [Branch Info]()
+- [Branch Info](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Branch-Info)
 
 
 ## 📚 Wiki Contributors
