@@ -7,6 +7,11 @@ This is a fun little project where I make an entire dimension with many biome en
 
 Below are some pages where you can find more information about my plans.
 
+# Branch Information
+See this page for more information about branches.
+- [Branch Info]()
+
+
 ## 📚 Wiki Contributors
 If you wish to become a wiki contributor for this modification contact me via email [northwesttreesgaming@gmail.com]().  
   
