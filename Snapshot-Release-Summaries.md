@@ -12,3 +12,6 @@ In this update, a new drill block has been added, now powered by Forge Energy. A
 
 # Indev 0.5.0 Snapshot (May 8, 2024)
 In this update, several additions have been made to the game, including the remainder of marble blocks and new stone materials such as basalt, marble, and shale, each with subtypes like cobbled, mossy cobbled, polished, and raw. Additional features like buttons, pressure plates, slabs, stairs, and walls for these subtypes have been introduced. A basic stone table with recipes for marble, basalt, and shale has been included, with more to come later. A new command (/tob) has been added to aid with function scripts, alongside support for world temperature and wind speed for the Season Device, and the introduction of weather temperature and a temperature function. The temperature overlay has been removed, and temperature procedures have been adjusted to run via the "minecraft:tick" function tag rather than on world or player tick updates. The temperature system has been fixed and corrected.
+
+# Indev 0.6.0 Snapshot (May 13, 2024)
+In this update, the main focus was upgrading MCreator to the latest build (2024.1) and migrating from Minecraft Forge (1.20.1) to NeoForge (1.20.4). The source code has been reset to clean up unneeded files and fix merge errors between the two API versions.
