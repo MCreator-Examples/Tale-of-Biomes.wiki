@@ -1,6 +1,6 @@
 # UPCOMING
 ### ADDED
-- Added Basalt basic tool table recipes.
+- Added Basalt basic stone table recipes.
 - Added Piruff wooden tool heads.
 - Added Piruff wooden tools
 - Added recipe unlocking system using scoreboards and functions.
