@@ -1,4 +1,14 @@
 # UPCOMING
+### ADDED
+- Added Basalt basic tool table recipes.
+- Added Piruff wooden tool heads.
+- Added Piruff wooden tools
+- Added recipe unlocking system using scoreboards and functions.
+### CHANGES
+
+- 
+
+# R-0.6.0-INDEV
 ### CHANGES
 - Ported to MCreator 2024.1
 - Ported to NeoForge API for 1.20.1
