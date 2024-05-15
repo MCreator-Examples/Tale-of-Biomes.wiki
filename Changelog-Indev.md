@@ -4,9 +4,9 @@
 - Added Piruff wooden tool heads.
 - Added Piruff wooden tools
 - Added recipe unlocking system using scoreboards and functions.
+- Added tag cycle support for the Basic Tool Table.
 ### CHANGES
-
-- 
+- Changed procedure names for the basic tool table GUI.
 
 # R-0.6.0-INDEV
 ### CHANGES
