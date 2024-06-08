@@ -1,14 +1,15 @@
 # UPCOMING
 ### ADDED
-- Added Basalt basic stone table recipes.
+- Added Basalt Basic Stone Table recipes.
 - Added Piruff wooden tool heads.
-- Added Piruff wooden tools
+- Added Piruff wooden tools.
 - Added recipe unlocking system using scoreboards and functions.
+- Added Shale Basic Stone Table recipes.
 - Added tag cycle support for the Basic Tool Table.
-- Added volcanic biome.
+- Added Volcanic biome.
 ### CHANGES
-- Changed procedure names for the basic tool table GUI.
-- Replaced Piruff log textures.
+- Changed procedure names for the Basic Tool Table GUI.
+- Replaced Piruff Log textures.
 
 # R-0.6.0-INDEV
 ### CHANGES
@@ -19,7 +20,7 @@
 # R-0.5.0-INDEV
 ### ADDED
 - Added remainder of the marble blocks.
-- Added new stone materials for basalt, marble, and shale.
+- Added new stone materials for Basalt, Marble, and Shale.
 - Added new stone materials have the following subtypes, cobbled, mossy cobbled, polished and raw.
 - Added additional stone subtype to shale for fossils though only a full block.
 - Added buttons for raw basalt, marble and shale subtypes.
