@@ -1,3 +1,7 @@
+> [!NOTE]
+> This page is updated to R-0.7.0-INDEV.  
+> Older versions may be different.
+
 # 📖 OVERVIEW
 The Basic Stone Table is an early game crafting table that can craft basic stone blocks. There is a recipe helper system built-in into the crafting station.
 ### BLOCK TYPES
