@@ -27,9 +27,9 @@ The station can be crafted in your player inventory crafting station using the f
 ![basic_tool_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/019373b7-4fa5-4a2e-97ee-e1a13d553694)
 
 - Eldenmoor Logs
-  - And blocks under the ``tale_of_biomes:logs/eldenmoor``
+  - And blocks under the ``tale_of_biomes:logs/eldenmoor`` tag.
 - Eldenmoor Planks
-  - And blocks under the ``tale_of_biomes:planks/eldenmoor``
+  - And blocks under the ``tale_of_biomes:planks/eldenmoor`` tag.
 
 # 📑 CHANGELOG
 - **R-0.2.0-INDEV**
