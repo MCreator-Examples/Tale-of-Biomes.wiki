@@ -3,15 +3,15 @@ These things may change over time as different priorities arise.
 This is the general plans for things to be done before ALPHA RELEASE 1
 
 # TODO
-### CRAFTING
+## CRAFTING
 - [ ] Basic Furnace
-### DECORATION
-- [ ] FLOWER POTS - Empty, Blue Aster, Goldenrod, Magenta Aster, Purple Aster, Wild Indigo, Red Spike
+- [ ] [Floral Station](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Floral-Station)
+## DECORATION
 - [ ] ROCKS - Mineral Rocks, Stone Rocks
 - [ ] BOULDERS - Mineral Boulder, Stone Boulder
 - [ ] STICKS - Piruff Sticks
 - [ ] LOGS - Piruff Log, Hollow Piruff Log, Fungus Piruff Log
-### CROPS
+## CROPS
 - [ ] Corn
 - [ ] Gourds
 - [ ] Horned Bush
