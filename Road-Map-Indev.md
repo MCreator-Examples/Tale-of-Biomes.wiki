@@ -35,7 +35,7 @@ This is the general plans for things to be done before ALPHA RELEASE 1
     - (33%) Zinc
     - (2%) Lead
 - [ ] Bronze 
-  - Pure, Mixed, Unpure
+  - [ ] Pure, Mixed, Unpure
   - [ ] Compound 
     - (88%) Copper 
     - (12%) Tin
