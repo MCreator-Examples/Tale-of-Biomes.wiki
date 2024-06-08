@@ -17,31 +17,31 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] Rice
 ## ORES
 - [ ] Coal 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Copper 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Iron 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Tin 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Zinc 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Lead 
-  - [ ] Pure, Mixed, Unpure
+  - Pure, Mixed, Unpure
 - [ ] Brass 
-  - [ ] Pure, Mixed, Unpure
-  - [ ] Compound 
+  - Pure, Mixed, Unpure
+  - Compound 
     - (65%) Copper 
     - (33%) Zinc
     - (2%) Lead
 - [ ] Bronze 
-  - [ ] Pure, Mixed, Unpure
-  - [ ] Compound 
+  - Pure, Mixed, Unpure
+  - Compound 
     - (88%) Copper 
     - (12%) Tin
 - [ ] Steel 
-  - [ ] Pure, Mixed, Unpure
-  - [ ] Compound
+  - Pure, Mixed, Unpure
+  - Compound
     - (50%) Coal 
     - (50%) Iron
 ## BLOCKS
