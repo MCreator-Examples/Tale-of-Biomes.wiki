@@ -1,5 +1,18 @@
 # 📖 OVERVIEW
-The Basic Stone Table is a custom crafting station with a built-in recipe helper that can craft basic stone-related blocks such as stairs, slabs, walls, buttons, pressure plates, and other variants of such blocks like polished, cobbled, mossy cobbled, and regular blocks. The station supports currently basalt, marble, and shale blocks.
+The Basic Stone Table is an early game crafting table that can craft basic stone blocks. There is a recipe helper system built-in into the crafting station.
+### BLOCK TYPES
+This station can craft the following block types.
+- [x] Full Blocks
+- [x] Stairs
+- [x] Slabs
+- [x] Walls
+- [x] Buttons
+- [x] Pressure Plates
+### BLOCK MATERIALS
+This station supports the following material types.
+- [x] Basalt
+- [x] Marble
+- [x] Shale
 
 # 🔧 CRAFTING
 The station can be crafted in your player inventory crafting station using the following recipe.  
