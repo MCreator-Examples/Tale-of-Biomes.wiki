@@ -1,3 +1,7 @@
+> [!NOTE]
+> This page is updated to R-0.7.0-INDEV.  
+> Older versions may be different.
+
 # 📖 OVERVIEW
 The Basic Tool Table is one of the first stations you will need to craft when you reach the Eldenmoor dimension. Once crafted you can use the built-in recipe helper system to craft tool parts and tools.
 ### TOOL PARTS
