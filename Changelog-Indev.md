@@ -1,12 +1,13 @@
 # UPCOMING
 ### ADDED
-- Added Basalt Basic Stone Table recipes.
-- Added Piruff wooden tool heads.
-- Added Piruff wooden tools.
+- Added Wooden Piruff tools and tool heads.
+- Added Recipe Helper to the Basic Stone Table.
+- Added Basalt block recipes to the Basic Stone Table.
+- Added Marble block recipes to the Basic Stone Table.
+- Added Shale block recipes to the Basic Stone Table.
+- Added tag cycle support for the Basic Tool Table and Basic Stone Table.
 - Added recipe unlocking system using scoreboards and functions.
-- Added Shale Basic Stone Table recipes.
-- Added tag cycle support for the Basic Tool Table.
-- Added Volcanic biome.
+- Added a new biome called Volcanic.
 ### CHANGES
 - Changed procedure names for the Basic Tool Table GUI.
 - Replaced Piruff Log textures.
@@ -73,6 +74,7 @@
 
 # R-0.2.0-INDEV
 ### ADDED
+- Added Basic Tool Table
 - Added a creative tab for blocks, resources, tools and decorations.
 - Added world variable based on wind speed, direction and temperature.
 - Added season items which can display the season in the dimension.
