@@ -1,0 +1,45 @@
+# 📖 OVERVIEW
+The Basic Tool Table is one of the first stations you will need to craft when you reach the Eldenmoor dimension. Once crafted you can use the built-in recipe helper system to craft tool parts and tools.
+### TOOL PARTS
+The station can make basic tool parts, they can be combined to make tools in the same station.
+- [x] Grips
+- [x] Axe Head
+- [x] Hoe Head
+- [x] Pickaxe Head
+- [x] Shovel Head
+- [x] Sickle Head
+- [x] Sword Head
+### TOOLS
+The following tools can be made in the same station.
+- [x] Axes
+- [x] Hoes
+- [x] Pickaxes
+- [x] Shovels
+- [x] Sickles
+- [x] Swords
+### TOOL MATERIALS
+- [x] Wooden Piruff tools and parts
+- [x] Stone Piruff tools and parts
+
+# 🔧 CRAFTING
+The station can be crafted in your player inventory crafting station using the following recipe.  
+  
+![basic_tool_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/019373b7-4fa5-4a2e-97ee-e1a13d553694)
+
+- Eldenmoor Logs
+  - And blocks under the ``tale_of_biomes:logs/eldenmoor``
+- Eldenmoor Planks
+  - And blocks under the ``tale_of_biomes:planks/eldenmoor``
+
+# 📑 CHANGELOG
+- **R-0.2.0-INDEV**
+  - Added block for the Basic Tool Table.
+  - Added Stone Piruff tools for axes, hoes, pickaxes, shovels and swords.
+  - Added parts for Stone axe, hoe, pickaxe, shovel, sword heads and Piruff grip.
+- **R-0.3.0-INDEV**
+  - Added Stone Piruff Sickle Tool and head.
+- **R-0.4.0-INDEV**
+  - Added recipe helper to the GUI.
+- **R-0.7.0-INDEV**
+  - Added tag cycle support for the Basic Tool Table recipe helper.
+  - Added Wooden Piruff tools and tool heads.
