@@ -14,37 +14,49 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 ## CROPS
 - [ ] Corn
 - [ ] Gourds
-- [ ] Horned Bush
 - [ ] Rice
-### ORES
-- [ ] Coal (Pure, Mixed, Unpure)
-- [ ] Copper (Pure, Mixed, Unpure)
-- [ ] Iron (Pure, Mixed, Unpure)
-- [ ] Tin (Pure, Mixed, Unpure)
-- [ ] Zinc (Pure, Mixed, Unpure)
-- [ ] Lead (Pure, Mixed, Unpure)
-- [ ] Brass (Pure, Mixed, Unpure) [(65%) Copper + (33%) Zinc + (2%) Lead]
-- [ ] Bronze (Pure, Mixed, Unpure) [(88%) Copper + (12%) Tin]
-- [ ] Steel (Pure, Mixed, Unpure) [Coal + Iron]
-### BLOCKS
+## ORES
+- [ ] Coal 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Copper 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Iron 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Tin 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Zinc 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Lead 
+  - [ ] Pure, Mixed, Unpure
+- [ ] Brass 
+  - [ ] Pure, Mixed, Unpure
+  - [ ] Compound 
+    - (65%) Copper 
+    - (33%) Zinc
+    - (2%) Lead
+- [ ] Bronze 
+  - Pure, Mixed, Unpure
+  - [ ] Compound 
+    - (88%) Copper 
+    - (12%) Tin
+- [ ] Steel 
+  - [ ] Pure, Mixed, Unpure
+  - [ ] Compound
+    - (50%) Coal 
+    - (50%) Iron
+## BLOCKS
 - [ ] Cobblestone
 - [ ] Dirt Paths
 - [ ] [Hay Bales](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/27)
-### ENTITIES
-- [ ] [Animal Troughs](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/26)
+## ENTITIES
 - [ ] [Bison](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/47)
 - [ ] [Coyote](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/48)
-- [ ] [Farmer Trader](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/46)
-- [ ] [Mower](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/45)
 - [ ] [Prairie Dog](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/49)
-### STRUCTURES
+## STRUCTURES
 - [ ] Coyote Dens - [PLAINS] [SPAWNER]
 - [ ] Prairie Dog Burrow - [PLAINS] [SPAWNER]
-- [ ] [Settlements](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/33)
 - [ ] Thatch Houses - [PLAINS & PIRUFF] [STRUCTURE]
-### ITEMS
-- [ ] [Scythe](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/44)
-### MECHANICS
+## MECHANICS
 - [ ] [Dynamic Dirt Paths](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/42)
 - [ ] [Temperature System](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/15)
 - [ ] [Thirst Mechanics](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/35)
