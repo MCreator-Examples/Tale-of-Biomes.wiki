@@ -44,7 +44,7 @@ This page is the main index page for copper-related features in the modification
 # 💎 Items
 ## 🧵 Resources
 - Copper Bar
-- Copper Dust
+- [Copper Dust](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper-Dust)
 - Copper Nugget
 - Raw Copper
 
