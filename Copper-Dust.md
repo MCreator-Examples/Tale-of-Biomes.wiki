@@ -49,7 +49,7 @@ This will create ``(10) Bronze Bars``. One cycle takes 1200 ticks (1 minute) to 
 - [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
 
 # 📑 Changelog
-- **R-0.7.0-INDEV**
+- [**R-0.7.0-INDEV**](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelog-Indev#r-070-indev)
   - Added tag for neoforge:dusts.
   - Added tag for neoforge:dusts/copper.
   - Added item for Mixed Copper Dust.
