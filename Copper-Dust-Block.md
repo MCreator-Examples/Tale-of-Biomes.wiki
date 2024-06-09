@@ -46,3 +46,12 @@ It will then be possible to put it through a ``Fueled Grinder`` to grind it back
 
 # 🔗 Related Pages
 - [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
+
+# 📑 Changelog
+- [**R-0.7.0-INDEV**](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelog-Indev#r-070-indev)
+  - Added tag for neoforge:dust_blocks.
+  - Added tag for neoforge:dust_blocks/copper.
+  - Added textures for Copper Dust Blocks.
+  - Added item for Mixed Copper Dust Block.
+  - Added item for Pure Copper Dust Block.
+  - Added item for Unpure Copper Dust Block.
