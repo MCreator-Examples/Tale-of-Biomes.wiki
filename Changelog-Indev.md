@@ -1,5 +1,8 @@
 # UPCOMING
-Stay Tuned!
+### ADDED
+- Added a Creative Tab for tool parts.
+### CHANGES
+- Moved tool parts to the new creative tab.
 
 # R-0.7.0-INDEV
 ### ADDED
