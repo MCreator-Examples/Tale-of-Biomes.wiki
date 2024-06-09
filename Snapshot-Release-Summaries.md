@@ -15,3 +15,6 @@ In this update, several additions have been made to the game, including the rema
 
 # Indev 0.6.0 Snapshot (May 13, 2024)
 In this update, the main focus was upgrading MCreator to the latest build (2024.1) and migrating from Minecraft Forge (1.20.1) to NeoForge (1.20.4). The source code has been reset to clean up unneeded files and fix merge errors between the two API versions.
+
+# Indev 0.7.0 Snapshot (June 9, 2024)
+In this update, a new biome called Volcanic has been added along with Basalt and Marble block recipes to the Basic Stone Table. Various types of copper dust items and their corresponding blocks have been introduced, along with a recipe helper tool. Additionally, a system for unlocking recipes using scoreboards and functions has been implemented. Changes include renaming procedure names for the Basic Tool Table GUI and alterations to textures for Basalt, Polished Basalt, Piruff Logs, and Stripped Piruff Logs, including the replacement of Piruff Log textures.
