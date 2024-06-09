@@ -24,12 +24,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] [Zinc Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/93)
 - [ ] [Lead Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/94)
 ### COMPOUND MINERALS
-- [ ] Brass
-- [ ] Bronze 
-  - Pure, Mixed, Unpure
-  - Compound 
-    - (88%) Copper 
-    - (12%) Tin
+- [ ] [Brass](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/95)
+- [ ] Bronze
 - [ ] Steel 
   - Pure, Mixed, Unpure
   - Compound
