@@ -9,3 +9,4 @@
 - ### [🧱 Blocks](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Blocks)
 - ### [🔨 Crafting](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting)
 - ### [🌎 Dimension](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor)
+- ### [💎 Minerals](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Minerals)
