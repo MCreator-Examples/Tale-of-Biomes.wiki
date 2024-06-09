@@ -16,19 +16,15 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] Gourds
 - [ ] Rice
 ## ORES
+### NATURAL MINERALS
 - [ ] [Coal Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/89)
 - [ ] [Copper Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/90)
 - [ ] [Iron Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/91)
 - [ ] [Tin Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/92)
-- [ ] Zinc Ore
-- [ ] Lead 
-  - Pure, Mixed, Unpure
-- [ ] Brass 
-  - Pure, Mixed, Unpure
-  - Compound 
-    - (65%) Copper 
-    - (33%) Zinc
-    - (2%) Lead
+- [ ] [Zinc Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/93)
+- [ ] [Lead Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/94)
+### COMPOUND MINERALS
+- [ ] Brass
 - [ ] Bronze 
   - Pure, Mixed, Unpure
   - Compound 
