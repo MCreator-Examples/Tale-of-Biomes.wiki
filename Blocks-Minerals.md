@@ -7,7 +7,7 @@ This page is an index of all the kinds of minerals in the mod.
 
 # Pages
 ### Natural
-- Coal Ore
+- Coal
 - Copper
 - Iron
 - Lead
