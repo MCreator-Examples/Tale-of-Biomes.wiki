@@ -1,4 +1,7 @@
 # UPCOMING
+Stay Tuned!
+
+# R-0.7.0-INDEV
 ### ADDED
 - Added a new biome called Volcanic.
 - Added Basalt block recipes to the Basic Stone Table.
