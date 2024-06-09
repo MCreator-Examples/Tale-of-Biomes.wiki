@@ -45,7 +45,7 @@ This will create ``(10) Bronze Bars``. One cycle takes 1200 ticks (1 minute) to 
 | Item | neoforge:dusts/copper | For some mechanics and cross-mod support. |
 
 # 🔗 Related Pages
-- [Copper]()
+- [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
 
 # 📑 Changelog
 - **R-0.7.0-INDEV**
