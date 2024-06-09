@@ -3,10 +3,10 @@
 > This page is in development, pages may not be made yet.  
 > The information provided is based on the [Development Discussions Tab.](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/categories/development)
 
-# 🎨 Texture
-| Copper Dust |
-| --- |
-| ![wiki_copper_dust_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/87659a92-9224-4418-bcd9-8e75a994992b) |
+# 🎨 Textures
+| Pure Copper Dust | Mixed Copper Dust | Unpure Copper Dust | 
+| --- | --- | --- |
+| ![wiki_pure_copper_dust_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/3b8de75c-605a-41c9-ad62-ea29bcc36602) | ![wiki_mixed_copper_dust_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/2535e5b5-cff4-4617-90d9-3777f4cd040c) | ![wiki_unpure_copper_dust_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/7e6bfb29-b168-40f1-8af9-dfad5cd49b26) |
 
 # 💬 Overview
 This is a sub-page for the [Copper Page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper).  
