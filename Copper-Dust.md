@@ -23,11 +23,11 @@ Each purity can be ground down into its corresponding counterpart.
 It is possible to create advanced resources by blasting copper with other resources. 
 
 ### Brass
-Brass is made by combining ``(6) Copper Dust``, ``(3) Zinc Dust``, and ``(1) Lead Dust`` of the same purity. 
+Brass is made by combining ``(6) Copper Dust``, ``(3) Zinc Dust``, and ``(1) Lead Dust`` of the same purity.  
 This will create ``(10) Brass Bars``. One cycle takes 1200 ticks (1 minute) to craft 10 items.
 
 ### Bronze
-Bronze is made by combining ``(8) Copper Dust`` and ``(2) Tin Dust`` of the same purity. 
+Bronze is made by combining ``(8) Copper Dust`` and ``(2) Tin Dust`` of the same purity.  
 This will create ``(10) Bronze Bars``. One cycle takes 1200 ticks (1 minute) to craft 10 items.
 
 # ⚙ Properties
