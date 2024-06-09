@@ -9,14 +9,10 @@ This page is the main index page for copper-related features in the modification
 
 # 🧱 Blocks
 ## 🧵 Resources
-### Raw Blocks
-- Mixed Raw Copper Block
-- Pure Raw Copper Block
-- Unpure Raw Copper Block
-### Ore Blocks
-- Mixed Copper Ore
-- Pure Copper Ore
-- Unpure Copper Ore
+### Mineral Blocks
+- [Copper Dust Block](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper-Dust-Block)
+- Copper Ore
+- Raw Copper Block
 ## 🏠 Building
 ### Copper
 - Copper Bars
