@@ -12,6 +12,7 @@
 This is a sub-page for the [Copper Page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper).  
 The main use for mineral dust is to produce compound minerals such as Brass and Bronze.
 
+# 🧪 Planned Features
 ## Obtaining
 Raw copper can be added to the Fuled Grinder which can turn it into copper dust. 
 
