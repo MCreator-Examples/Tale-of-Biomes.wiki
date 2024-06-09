@@ -9,7 +9,7 @@ This page is an index of all the kinds of minerals in the mod.
 # Pages
 ### Natural
 - [Coal](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Coal)
-- Copper
+- [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
 - Iron
 - Lead
 - Tin
