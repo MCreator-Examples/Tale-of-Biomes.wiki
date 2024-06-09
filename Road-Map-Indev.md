@@ -16,10 +16,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] Gourds
 - [ ] Rice
 ## ORES
-- [ ] Coal 
-  - Pure, Mixed, Unpure
-- [ ] Copper 
-  - Pure, Mixed, Unpure
+- [ ] [Coal Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/89)
+- [ ] Copper
 - [ ] Iron 
   - Pure, Mixed, Unpure
 - [ ] Tin 
