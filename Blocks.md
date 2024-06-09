@@ -5,5 +5,4 @@
 # Overview
 This page is an index of all the kinds of blocks in the mod.
 ### PAGES
-- [Minerals](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Minerals)
 - [Lantern](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Lantern)
