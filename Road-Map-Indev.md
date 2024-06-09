@@ -25,12 +25,8 @@ This is the general plans for things to be done before ALPHA RELEASE 1
 - [ ] [Lead Ore](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/94)
 ### COMPOUND MINERALS
 - [ ] [Brass](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/95)
-- [ ] Bronze
-- [ ] Steel 
-  - Pure, Mixed, Unpure
-  - Compound
-    - (50%) Coal 
-    - (50%) Iron
+- [ ] [Bronze](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/96)
+- [ ] [Steel](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/97)
 ## BLOCKS
 - [ ] Cobblestone
 - [ ] Dirt Paths
