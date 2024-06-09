@@ -16,7 +16,7 @@ The main use for mineral dust is to produce compound minerals such as Brass and 
 Raw copper can be added to the Fuled Grinder which can turn it into copper dust. 
 
 ## Purity
-Three kinds of ores can be generated based on the purity of the resource. 
+Three kinds of ores can be generated based on the purity of the resource.  
 Each purity can be ground down into its corresponding counterpart. 
 
 ## Blasting Furnace
