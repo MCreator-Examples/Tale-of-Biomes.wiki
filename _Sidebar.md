@@ -19,4 +19,3 @@
 
 # ELDENMOOR
 - ### [🔨 Crafting](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting)
-- ### [💎 Minerals](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Minerals)
