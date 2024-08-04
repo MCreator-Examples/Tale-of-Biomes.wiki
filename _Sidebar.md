@@ -16,6 +16,3 @@
 # 🔗 MOD PAGES
 - ### 🔗 [MCreator](https://mcreator.net/modification/102925/tale-biomes)
 - ### 🔗 [YouTube Series](https://www.youtube.com/playlist?list=PL5k7swYOU_yQTDGJcZerO2KX3nkn_ya7k)
-
-# ELDENMOOR
-- ### [🔨 Crafting](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting)
