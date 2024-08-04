@@ -28,7 +28,7 @@ Make sure to provide your Discord contact information in your email and an estim
 
 # 📁 RELEASES
 ## 🧪 INDEV
-- ### 📋 [CHANGES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelog-Indev)
+- ### 📋 [CHANGES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelogs)
 - ### 📈 [ROAD MAP](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map-Indev)
 - ### 📁 [RELEASES](https://github.com/MCreator-Examples/Tale-of-Biomes/releases)
 
