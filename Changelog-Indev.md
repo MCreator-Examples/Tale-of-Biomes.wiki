@@ -6,6 +6,8 @@
 - Added overlay for thirst bar icons.
 ### REMOVED
 - Removed old volcanic biome features.
+### CHANGES
+- Updated mod to NeoForge 1.20.6
 ### FIXES
 - Fixed Prairie Dogs can sometimes walk while in the standing state.
 ### KNOWN ISSUES
