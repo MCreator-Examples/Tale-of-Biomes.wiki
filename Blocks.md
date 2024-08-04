@@ -1,9 +1,3 @@
-> [!NOTE]
-> ## 🚧 Work In Progress
-> This page is in development, pages may not be made yet.  
-> The information provided is based on the [Development Discussions Tab.](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/categories/development)
-
-# Overview
-This page is an index of all the kinds of blocks in the mod.
-### PAGES
+# 🧱 LIST OF BLOCKS
+## DECORATION BLOCKS
 - [Lantern](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Lantern)
