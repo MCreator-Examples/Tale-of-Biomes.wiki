@@ -3,9 +3,3 @@
 # WELCOME TALE OF BIOMES
 You can find the MCreator Lore series on my [MCreator channel](https://youtube.com/playlist?list=PL5k7swYOU_yQTDGJcZerO2KX3nkn_ya7k&si=YTPbgq1blZ0kQ-TE). 
 This is a fun little project where I make an entire dimension with many biome entities using my pixel art style and ideas, and some ideas the community suggests. Below are some pages where you can find more information about my plans.
-
-## 🧪 DEVELOPMENT
-| DEVELOPMENT | DOCUMENTS | ISSUE TRACKER | SITES |
-| --- | --- | --- | --- |
-| 🕒 [Planned Features](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Features) | 📜 [Snapshot Summaries](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Snapshot-Release-Summaries) | 🐞 [Report Bug/Issue](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/new?assignees=&labels=Bug&projects=&template=Report-Bug.yml&title=%5BBug%5D%3A+) | 🔗 [MCreator](https://mcreator.net/modification/102925/tale-biomes) |
-| ⚙ [Projects](https://github.com/orgs/MCreator-Examples/projects/8) | 📋 [Changlog Pages](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changelogs) | 💡 [Share Idea/Suggestion](https://github.com/MCreator-Examples/Tale-of-Biomes/issues/new?assignees=&labels=Feature&projects=&template=Suggestion.yml&title=%5BFeature%5D%3A+) | 🔗 [YouTube Series](https://www.youtube.com/playlist?list=PL5k7swYOU_yQTDGJcZerO2KX3nkn_ya7k) |
