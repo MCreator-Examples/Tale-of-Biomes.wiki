@@ -2,6 +2,6 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | 👑 Armor | 🗺 [Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes) | 🧱 [Blocks](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Blocks) | 💬 Commands | 📝 Config |
-| 🌾 Crops | 🩸 Damage | 🌌 [Dimensions](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Dimensions) | 🧪 Effects | 🐺 Entities |
-| 🌳 Features | 🌽 Food | 📜 Functions | 💍 Items | ⚙ [Mechanics](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Mechanics) |
-| 📦 Loot Tables | 🥽 Overlays | 🧩 Structures | | |
+| 📚 Crafting | 🌾 Crops | 🩸 Damage | 🌌 [Dimensions](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Dimensions) | 🧪 Effects |
+🐺 Entities | 🌳 Features | 🌽 Food | 📜 Functions | 💍 Items |
+| ⚙ [Mechanics](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Mechanics) | 📦 Loot Tables | 🥽 Overlays | 🧩 Structures | | |
