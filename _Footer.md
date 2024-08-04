@@ -1,7 +1,7 @@
-# TALE OF BIOME - WIKI CATEGORES
+# TALE OF BIOME - WIKI CATEGORIES
 | | | | | |
 | --- | --- | --- | --- | --- |
-| 👑 Armor | 🗺 Biomes | 🧱 Blocks | 💬 Commands | 📝 Config |
+| 👑 Armor | 🗺 [Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes) | 🧱 Blocks | 💬 Commands | 📝 Config |
 | 🌾 Crops | 🩸 Damage | 🌌 Dimension | 🧪 Effects | 🐺 Entities |
 | 🌳 Features | 🌽 Food | 📜 Functions | 💍 Items | ⚙ Mechanice |
 | 📦 Loot Tables | 🥽 Overlays | 🧩 Structures | | |
