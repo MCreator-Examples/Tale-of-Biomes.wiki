@@ -18,7 +18,5 @@
 - ### 🔗 [YouTube Series](https://www.youtube.com/playlist?list=PL5k7swYOU_yQTDGJcZerO2KX3nkn_ya7k)
 
 # ELDENMOOR
-- ### [🧱 Blocks](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Blocks)
 - ### [🔨 Crafting](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting)
-- ### [🌎 Dimension](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor)
 - ### [💎 Minerals](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Minerals)
