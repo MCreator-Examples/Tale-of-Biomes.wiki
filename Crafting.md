@@ -1,6 +1,4 @@
-# OVERVIEW
-This page lists the crafting stations in the modifications.
-# ELDENMOOR
+# 📚 LIST OF CRAFTING STATIONS
 | Icon | Page |
 | --- | --- |
 | 🔨 | [Basic Tool Table](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Basic-Tool-Table) |
