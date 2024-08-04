@@ -1,4 +1,4 @@
-# TALE OF BIOME - WIKI
+# TALE OF BIOME - WIKI CATEGORES
 | | | | | |
 | --- | --- | --- | --- | --- |
 | 👑 Armor | 🗺 Biomes | 🧱 Blocks | 💬 Commands | 📝 Config |
