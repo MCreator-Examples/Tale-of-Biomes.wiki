@@ -1,7 +1,17 @@
-# UPCOMING
-Stay Tuned!
+# UPCOMING (AUG 4th)
+### ADDED
+- Added new volcanic biome features.
+- Added new jigsaw structure for Prairie Dog Dens
+- Added basic mechanics for a thirst system, more to come for this soon.
+- Added overlay for thirst bar icons.
+### REMOVED
+- Removed old volcanic biome features.
+### FIXES
+- Fixed Prairie Dogs can sometimes walk while in the standing state.
+### KNOWN ISSUES
+- Crops do not grow at the moment.
 
-# R-0.8.0-INDEV
+# 0.8.0-INDEV
 ### ADDED
 - Added a Creative Tab for tool parts.
 - Added Prairie Dogs
@@ -14,7 +24,7 @@ Stay Tuned!
 - Crops do not grow at the moment.
 - Prairie Dogs can sometimes walk while in the standing state.
 
-# R-0.7.0-INDEV
+# 0.7.0-INDEV
 ### ADDED
 - Added a new biome called Volcanic.
 - Added Basalt block recipes to the Basic Stone Table.
@@ -27,20 +37,20 @@ Stay Tuned!
 - Added Shale block recipes to the Basic Stone Table.
 - Added tag cycle support for the Basic Tool Table and Basic Stone Table.
 - Added Wooden Piruff tools and tool heads.
-
 ### CHANGES
 - Changed procedure names for the Basic Tool Table GUI.
 - Changed textures for Basalt and Polished Basalt.
 - Changed textures for Piruff Logs and Stripped Piruff Logs.
 - Replaced Piruff Log textures.
 
-# R-0.6.0-INDEV
+# 0.6.0-INDEV
 ### CHANGES
 - Ported to MCreator 2024.1
 - Ported to NeoForge API for 1.20.1
 ### ISSUES
 - Currently no known issues with the migration to report.
-# R-0.5.0-INDEV
+
+# 0.5.0-INDEV
 ### ADDED
 - Added remainder of the marble blocks.
 - Added new stone materials for Basalt, Marble, and Shale.
@@ -68,7 +78,7 @@ Stay Tuned!
 ### NOTES
 - Temperature mechanics have been corrected see [this wiki page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Temperature) for more details.
 
-# R-0.4.0-INDEV
+# 0.4.0-INDEV
 ### ADDED
 - Added a new drill block that uses Forge Energy.
 - Added new blocks called Marble, Polished Marble, Cobbled Marble, and Mossy Cobbled Marble.
@@ -81,7 +91,7 @@ Stay Tuned!
 - Fixed critical issues with Gradle not loading properly after setting up GitHub files.
 - The issue was fixed by removing files imported from GitHub and then copying over files I backed up from R-0.3.0-INDEV.
 
-# R-0.3.0-INDEV
+# 0.3.0-INDEV
 ### ADDED
 - Added world variable based on wind direction, speed and temperature.
 - Added new Piruff tree structures.
@@ -94,7 +104,7 @@ Stay Tuned!
 ### CHANGES
 - Changed textures for rice crops.
 
-# R-0.2.0-INDEV
+# 0.2.0-INDEV
 ### ADDED
 - Added Basic Tool Table
 - Added a creative tab for blocks, resources, tools and decorations.
@@ -136,7 +146,7 @@ Stay Tuned!
 - Lanterns turn on and off based on the "startTime" and "endTime".
 - Lanterns can be set by right-clicking or shift + right-clicking.
 
-# R-0.1.0-INDEV
+# 0.1.0-INDEV
 ### ADDED
 - Added dimension.
 - Added dirt and grass blocks.
