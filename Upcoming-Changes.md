@@ -9,6 +9,9 @@
 - Fixed Piruff Vines being able to float.
 - Fixed Piruff Leaves not dropping saplings or sticks.
 
+### CHANGES
+- Moss Carpet now requires a solid face under it to be placed.
+
 ### REMOVED
 - Removed unused loot tables for rice crops.
 
