@@ -8,12 +8,20 @@
 - Fixed some cases of grass turning to dirt when they should haven't.
 - Fixed Piruff Vines being able to float.
 - Fixed Piruff Leaves not dropping saplings or sticks.
+- Fixed some issues with the grass block spamming console.
 
 ### CHANGES
 - Moss Carpet now requires a solid face under it to be placed.
+- Tall grass and flowers have slower generations on natural grass blocks.
 
 ### REMOVED
-- Removed unused loot tables for rice crops.
+- Removed unused loot tables for Rice Crops.
+- Removed tile entity support for Grass Blocks.
+
+### KNOWN ISSUES
+- The volcanic biome has some pre-generation issues regarding features.
+- In some cases, the PlayerTemperatureProcedure.java causes functions not to work.
+- World temperature is not working as it should.
 
 # TASKS
 ### CROP DAMAGE SYSTEM
