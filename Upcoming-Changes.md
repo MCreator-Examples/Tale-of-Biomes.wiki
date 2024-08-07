@@ -3,6 +3,11 @@
 - Added Piruff Sticks, now part of drops for Piruff Leaves.
 - Added growth_time, max_health, and damage_time rice crop config settings.
 - Added basic growth, health and damage mechanics for rice crops through config settings.
+- Added temperature support for both local and global sides.
+- Added global temperature support for wind, time, weather, and season.
+- Added local temperature support for height and biome.
+- Added biome temperature tags which categorize biome temperature.
+- Added local temperature support for blocks, players and entities.
 
 ### FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
@@ -13,10 +18,12 @@
 ### CHANGES
 - Moss Carpet now requires a solid face under it to be placed.
 - Tall grass and flowers have slower generations on natural grass blocks.
+- Reworked the temperature system.
 
 ### REMOVED
 - Removed unused loot tables for Rice Crops.
 - Removed tile entity support for Grass Blocks.
+- Removed old temperature procedures, things may have broken.
 
 ### KNOWN ISSUES
 - The volcanic biome has some pre-generation issues regarding features.
