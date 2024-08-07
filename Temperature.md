@@ -1,31 +1,24 @@
-# Overview
-As of v0.5.0-Indev temperature values have been reconfigured.
+# OVERVIEW
+As of 0.10.0-Indev, the temperature system has been redesigned completely. 
+There are two layers that makeup temperature, mainly because some things need to be in a local layer of the game. 
+I will do my best to explain the system below.
+## GLOBAL
+The global layer controls four modifier of the temperature system:
 
-## Temperature ranges
-| Temperature Type | Min Temperature C | Max Temperature C |
-| --- | --- | --- |
-| Season Shift | -15 | 15 |
-| Time | -6 | 6 |
-| Weather | -4 | 4 |
-| Wind | -5 | 0 |
+- Season
+- Time
+- Weather
+- Wind
 
-## World base temperature
-| Season | Min Temperature C | Max Temperature C |
-| --- | --- | --- |
-| Spring/Fall | -15 | 10 |
-| Summer | 0 | 25 |
-| Winter | -30 | -5 |
+### SEASON
+The season modifier is based on the four seasons (Winter, Spring, Summer and Autumn).
+Each season has a set temperature value which controls the base temperature value for the rest of the modifiers.
+The temperature takes the base temperature and then changes the range randomly by adding a value between the min and max ranges.
+Also, the min and max ranges are integers.
 
-## Temperature with biome temperature
-| Season | Min Temperature C | Max Temperature C |
-| --- | --- | --- |
-| Spring/Fall | -35 | 30 |
-| Summer | -20 | 45 |
-| Winter | -50 | 15 |
-
-## Notes
-1. These all support world temperature using server-side variables.
-2. Biome support will be added on an entity end block level based on these values.
-3. Biome temperature will range between -20 and 20 C
-4. Biome temperature will help shift the values to a warmer client with the average temperature being +10 C
-5. For example Plains would be about -5 to 20 during the spring/fall 10 to 35 during the summer and -20 to 5 during the winter.
+| Season | Base Temperature | Dynamic Min | Dynamic Max | Min Temperature | Max Temperature |
+| --- | --- | --- | --- | --- | --- |
+| Winter | 4 | -4 | 4 | 0 | 8 |
+| Spring | 10 | -4 | 5 | 6 | 15 |
+| Summer | 20 | -5 | 5 | 15 | 25 |
+| Autumn | 10 | -4 | 5 | 6 | 15 |
