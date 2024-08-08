@@ -2,15 +2,16 @@
 As of 0.10.0-Indev, the temperature system has been redesigned completely. 
 There are two layers that makeup temperature, mainly because some things need to be in a local layer of the game. 
 I will do my best to explain the system below.
-## GLOBAL
-The global layer controls four modifier of the temperature system:
+
+# GLOBAL TEMPERATURE
+The global layer controls four modifiers of the temperature system:
 
 - Season
 - Time
 - Weather
 - Wind
 
-### SEASON
+## SEASON
 The season modifier is based on the four seasons (Winter, Spring, Summer and Autumn).
 Each season has a set temperature value which controls the base temperature value for the rest of the modifiers.
 The temperature takes the base temperature and then changes the range randomly by adding a value between the dynamic min and max ranges.
@@ -24,7 +25,7 @@ The dynamic range will update every hour (1000 ticks) in-game.
 | Summer | 20 | -5 | 5 | 15 | 25 |
 | Autumn | 10 | -4 | 5 | 6 | 15 |
 
-### TIME
+## TIME
 Time is the second modifier for the temperature, this is added to the temperature for seasons with the other two modifiers. 
 The time-temperature changes the temperature based on 8 time periods in the game time. 
 Time updates every tick and has specific conditions to keep it on track so it does not get out of sync with the game time. 
@@ -42,7 +43,7 @@ When temperature increases or decreases it does so based on the time between the
 | 14000 | 8 PM | 15999 | 10 PM | -5 | Subract | Will decrease each tick by 0.0125 |
 | 16000 | 10 PM | 17999 | 12 AM | -10 | Subract | Will decrease each tick by 0.0125 |
 
-### WIND
+## WIND
 The wind modifier is the third part that makes up the world temperature. 
 The wind can change every hour in-game. 
 The temperature is based on wind speed which has a cooling effect on the temperature. 
@@ -57,7 +58,7 @@ Lastly, the speed then is converted by the following math.
 worldWindTemperature = (0 - ((worldWindSpeed / worldMaxWindSpeed) * 5))
 ```
 
-### WEATHER
+## WEATHER
 The final global modifier is based on weather. 
 This has three conditions which is a static temperature drop which has a cooling effect on the environment. 
 Now in some cases, the weather can be thundering but not producing rain this is normally found in warm climates like deserts. 
@@ -72,7 +73,7 @@ For the base temperature though for the world, it only takes into account thunde
 | false | true | -3 |
 | false | false | 0 |
 
-### FINAL WORLD TEMPERATURE
+## FINAL WORLD TEMPERATURE
 So once this is all calculated the final math is run to calculate the world temperature. 
 It also saves the temperature to both Celcius and Fahrenheit formats. 
 ```
@@ -80,3 +81,70 @@ Local:temperature = (((worldSeasonTemperature + worldWindTemperature) + worldTim
 worldTemperatureC = local:temperature
 worldTemperatureF = ((local:temperature * 1.8) + 32)
 ```
+# LOCAL TEMPERATURE
+Local temperature happens locally in the world.
+In some cases like biomes, it was not possible to pass over to world variables because it's not a server-side feature. 
+Other factors are things that are affected locally like the height of the player. 
+To allow support for players, entities and blocks I needed to combine a new local system with the worldTemperatureC variable saved in the prior section. 
+
+## BIOME
+Biomes are grouped under five tags which control the local biome temperature for the blocks, entities and players. 
+Each local type is saved a bit differently. I won't go into too much detail but I will cover the basics. 
+The values are the same for all forms of local biome temperature the only difference is the way it's stored.
+- For entities NeoForge NBT is saved to the entity. 
+- For blocks, NeoForge NBT is saved to the block. 
+- For players player lifetime variables are saved to the client. 
+
+### BIOME BLOCKS
+Blocks are assigned a single NBT variable called ``tobBiomeTemperature``. 
+Blocks test for the biome at the current block location using the assigned biome tags. 
+
+> It will be possible to run the /toba command to apply the data to your custom block tile entities.
+
+### BIOME ENTITIES
+Entities are assigned a single NBT variable called ``tobBiomeTemperature``. 
+Entities test for the biome at the current entities using additional commands.
+
+> It will be possible to run the /toba command to apply the data to your custom block tile entities.
+
+### BIOME PLAYERS
+Players are assigned a global lifetime variable ``playerBiomeTemperature`` which is used later on when combining the final temperature. 
+
+### BIOME TEMPERATURE VALUES.
+Biome temperature relates to the 5 tags which are listed below with the assigned temperature values.
+| Temperature | Biome Tag |
+| --- | --- |
+| 10 | tale_of_biomes:temperature/hot |
+| 5 | tale_of_biomes:temperature/toasty |
+| 0 | tale_of_biomes:temperature/warm |
+| -5 | tale_of_biomes:temperature/chilly |
+| -10 | tale_of_biomes:temperature/cold |
+
+## HEIGHT
+### TEMPERATURE
+Height temperature changes 1 value every 10 blocks and is based on three parts.
+- Above sea level
+- Between Y=62 and Y=32
+- And below Y=31
+
+| Part | Change | Notes |
+| --- | --- | --- |
+| Above Y=63 | -1 per 10 blocks | Temperature colder the higher the player is |
+| Between Y=62 and Y=32 | -1 per 10 blocks | Temperature gets colder the deeper you go down. |
+| Below Y=31 | +1 per 10 blocks | The temperature gets hotter the deeper you go down. |
+
+### SNOWING WEATHER
+As mentioned above I added a script to take care of biomes that snow at specific layers in the world when it rains. 
+The base game is already broken up into five groups for biome temperature for the core game. 
+So I just needed to apply my tags to every biome to add full support for vanilla biomes. 
+The temperature is applied to the height value directly which is then combined with the world value.
+The total difference with the temperature is only ``-3C`` which is not much but enough to keep to the pattern of the weather temperature.
+Below is a quick chart based on this wiki [page for snowfall](https://minecraft.wiki/w/Snowfall).
+
+| Min Y Level | Condition | Temperature | Biome Tag |
+| --- | --- | --- | --- |
+| 320 | Raining | -3 | tale_of_biomes:temperature/hot |
+| 193 | Raining | -3 | tale_of_biomes:temperature/toasty |
+| 153 | Raining | -3 | tale_of_biomes:temperature/warm |
+| 113 | Raining | -3 | tale_of_biomes:temperature/chilly |
+| -64 | Raining | -3 | tale_of_biomes:temperature/cold |
