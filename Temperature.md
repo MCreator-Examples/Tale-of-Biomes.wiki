@@ -90,7 +90,9 @@ To allow support for players, entities and blocks I needed to combine a new loca
 ## BIOME
 Biomes are grouped under five tags which control the local biome temperature for the blocks, entities and players. 
 Each local type is saved a bit differently. I won't go into too much detail but I will cover the basics. 
-The values are the same for all forms of local biome temperature the only difference is the way it's stored.
+The values are the same for all forms of local biome temperature the only difference is the way it's stored. 
+You can find a full list of all the biomes with temperatures in the base game and Tale of Biomes on [this page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biome-Temperatures).
+
 - For entities NeoForge NBT is saved to the entity. 
 - For blocks, NeoForge NBT is saved to the block. 
 - For players player lifetime variables are saved to the client. 
