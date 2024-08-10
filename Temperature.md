@@ -150,3 +150,12 @@ Below is a quick chart based on this wiki [page for snowfall](https://minecraft.
 | 153 | Raining | -3 | tale_of_biomes:temperature/warm |
 | 113 | Raining | -3 | tale_of_biomes:temperature/chilly |
 | -64 | Raining | -3 | tale_of_biomes:temperature/cold |
+
+If the biome is not in any of the tags listed above biomes are then categorized under Minecraft's biome temperature.
+| Min Y Level | Condition | ToB Temperature | Min Temperature | Max Temperature |
+| --- | --- | --- | --- | --- |
+| 320 | Raining | -3 | > 1.6 | ≤ 2.0 |
+| 193 | Raining | -3 | > 0.8 | ≤ 1.6 |
+| 153 | Raining | -3 | ≥ -0.8 | ≤ 0.8 |
+| 113 | Raining | -3 | ≥ -1.6 | < -0.8 |
+| -64 | Raining | -3 | ≥ -2 | < -1.6 |
