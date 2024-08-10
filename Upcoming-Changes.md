@@ -5,20 +5,22 @@
 - Added basic growth, health and damage mechanics for rice crops through config settings.
 - Added temperature support for both local and global sides.
 - Added global temperature support for wind, time, weather, and season.
-- Added local temperature support for height and biome.
+- Added local temperature support for height, snowfall and biome.
 - Added biome temperature tags which categorize biome temperature.
 - Added local temperature support for blocks, players and entities.
+- Added settings config file with some temperature settings.
+- Added placement condition for Moss Carpet so that it helps with mining Piriff trees.
 
 ### FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
 - Fixed Piruff Vines being able to float.
 - Fixed Piruff Leaves not dropping saplings or sticks.
 - Fixed some issues with the grass block spamming console.
+- Fixed issues with the old temperature system.
 
 ### CHANGES
-- Moss Carpet now requires a solid face under it to be placed.
-- Tall grass and flowers have slower generations on natural grass blocks.
-- Reworked the temperature system.
+- Changed grass block plant generation speed.
+- Changed and redesigned the entire temperature system.
 
 ### REMOVED
 - Removed unused loot tables for Rice Crops.
@@ -26,9 +28,12 @@
 - Removed old temperature procedures, things may have broken.
 
 ### KNOWN ISSUES
-- The volcanic biome has some pre-generation issues regarding features.
-- In some cases, the PlayerTemperatureProcedure.java causes functions not to work.
-- World temperature is not working as it should.
+- The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
+
+### NOTES
+- Moss Carpet now requires a solid top face of the block to be placed.
+- Settings config file may be restructured or removed in the future.
+- Additional temperature configuration is planned at a later date as seen in this discussion [#111](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/111)
 
 # TASKS
 ### CROP DAMAGE SYSTEM
