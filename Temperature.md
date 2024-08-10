@@ -1,7 +1,10 @@
 # OVERVIEW
 As of 0.10.0-Indev, the temperature system has been redesigned completely. 
-There are two layers that makeup temperature, mainly because some things need to be in a local layer of the game. 
+Two layers make up the temperature, mainly because some things need to be in a local layer of the game. 
 I will do my best to explain the system below.
+
+### MOD SUPPORT
+- You can find mod support at the [bottom of the page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Temperature/_edit#mod-support).
 
 # GLOBAL TEMPERATURE
 The global layer controls four modifiers of the temperature system:
@@ -86,6 +89,10 @@ Local temperature happens locally in the world.
 In some cases like biomes, it was not possible to pass over to world variables because it's not a server-side feature. 
 Other factors are things that are affected locally like the height of the player. 
 To allow support for players, entities and blocks I needed to combine a new local system with the worldTemperatureC variable saved in the prior section. 
+  
+The local temperature system is based on two modifiers.
+- Biome
+- Height
 
 ## BIOME
 Biomes are grouped under five tags which control the local biome temperature for the blocks, entities and players. 
@@ -159,3 +166,45 @@ If the biome is not in any of the tags listed above biomes are then categorized 
 | 153 | Raining | -3 | ≥ -0.8 | ≤ 0.8 |
 | 113 | Raining | -3 | ≥ -1.6 | < -0.8 |
 | -64 | Raining | -3 | ≥ -2 | < -1.6 |
+
+# MOD SUPPORT
+Mod support is made easy! Three types of things are supported. Blocks, Entities and Players.
+## BLOCKS
+To give a block the NeoForge NBT block tags. You can run the following command using block tick update.  
+  
+Minecraft Command:
+```
+toba run temperature block
+```
+This will then assign four block NBT math variables to the block.  
+Your mod can then test for both Celcius and Fahrenheit.
+> [!IMPORTANT]
+> Please note that these variables are on the server side only.
+> - tobBiomeTemperature
+> - tobHeightTemperature
+> - tobTemperatureC
+> - tobTemperatureF
+
+## ENTITIES
+To give an entity the NeoForge NBT block tags. You can run the following command using entity tick update.  
+  
+Minecraft Command:
+```
+toba run temperature mob
+```
+This will then assign four entity NBT math variables to the entity.  
+Your mod can then test for both Celcius and Fahrenheit.
+> [!IMPORTANT]
+> Please note that these variables are on the server side only.
+> - tobBiomeTemperature
+> - tobHeightTemperature
+> - tobTemperatureC
+> - tobTemperatureF
+
+## PLAYERS
+Players are assigned two entity NBT math variables.  
+Your mod can then test for both Celcius and Fahrenheit.
+> [!IMPORTANT]
+> Depending on the trigger you are running you may be able to use these both on the server and client side.
+> - tobTemperatureC
+> - tobTemperatureF
