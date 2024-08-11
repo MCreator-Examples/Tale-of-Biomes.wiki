@@ -61,12 +61,12 @@ If you are looking for a [Road Map](https://github.com/MCreator-Examples/Tale-of
 - [x] Quicklime, Limestone, Cobbled Limestone
 - [x] Clay, Sand, Stone, and Dirt
 - [x] Grass and Grass Growth
+- [x] Prairie Dog and Prairie Dog Burrow
 - [ ] Wild Rice and Corn plants
 - [ ] Thatch Houses
 - [ ] Corn Crops
 - [ ] Gourd Crops
 - [ ] Flower Crops
 - [ ] Coyote and Coyote Dens
-- [ ] Prairie Dog and Prairie Dog Burrow
 - [ ] Bison
 - [ ] Plains biome food
