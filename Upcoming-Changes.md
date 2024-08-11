@@ -35,7 +35,7 @@
 - The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
 
 ### NOTES
-- Tall grass now has a 1 in 10 chance of dropping rice seeds.
+- Tall grass now has a 1 in 4 chance of dropping rice seeds.
 - Rice crops do not take damage for the first blockstate stage.
 - Moss Carpet now requires a solid top face of the block to be placed.
 - Settings config file may be restructured or removed in the future.
