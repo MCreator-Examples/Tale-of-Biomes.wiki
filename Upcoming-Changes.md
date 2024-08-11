@@ -18,6 +18,7 @@
 - Fixed Piruff Leaves not dropping saplings or sticks.
 - Fixed some issues with the grass block spamming console.
 - Fixed issues with the old temperature system.
+- Fixed tall grass always dropping seeds.
 
 ### CHANGES
 - Changed grass block plant generation speed.
@@ -33,6 +34,8 @@
 - The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
 
 ### NOTES
+- Tall grass now has a 1 in 10 chance of dropping rice seeds.
+- Rice crops do not take damage for the first blockstate stage.
 - Moss Carpet now requires a solid top face of the block to be placed.
 - Settings config file may be restructured or removed in the future.
 - Additional temperature configuration is planned at a later date as seen in this discussion [#111](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/111)
