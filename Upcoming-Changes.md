@@ -1,8 +1,9 @@
 # UPCOMING (September 1st, 2024)
 ### ADDED
 - Added Piruff Sticks, now part of drops for Piruff Leaves.
-- Added growth_time, max_health, and damage_time rice crop config settings.
+- Added crop settings config file and settings.
 - Added basic growth, health and damage mechanics for rice crops through config settings.
+- Added advanced mechanics for rice crops for water and light.
 - Added temperature support for both local and global sides.
 - Added global temperature support for wind, time, weather, and season.
 - Added local temperature support for height, snowfall and biome.
