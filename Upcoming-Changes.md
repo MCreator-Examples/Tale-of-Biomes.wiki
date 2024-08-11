@@ -21,6 +21,7 @@
 ### CHANGES
 - Changed grass block plant generation speed.
 - Changed and redesigned the entire temperature system.
+- Changed some function registry names to follow a specific name system.
 
 ### REMOVED
 - Removed unused loot tables for Rice Crops.
