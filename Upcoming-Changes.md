@@ -21,6 +21,7 @@
 - Fixed tall grass always dropping seeds.
 
 ### CHANGES
+- Changed the creative tab ordering and organized the tabs.
 - Changed grass block plant generation speed.
 - Changed and redesigned the entire temperature system.
 - Changed some function registry names to follow a specific name system.
