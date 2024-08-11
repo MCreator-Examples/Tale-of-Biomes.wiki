@@ -46,3 +46,6 @@ The blocks in this tag should be prioritized under the space-checking block tags
 | --- | --- | --- |
 | Block | tale_of_biomes | grass_growth/flower_plains |
 | Block | tale_of_biomes | grass_growth/defualt |
+
+# 🧪 Future Plans
+In the future, I plan to expand this feature to support cross-mod integration, allowing other mods to utilize it through commands and configuration settings.
