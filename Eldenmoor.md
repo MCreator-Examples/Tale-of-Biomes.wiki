@@ -1,21 +1,15 @@
 ![MCreator_Lore_Ep40](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/6ed00ebc-fc6b-47e4-a5ae-be60589c8497)
 
-Eldenmoor is a dimension that the player enters after they kill a witch. 
-The dimension is an alternate universe similar to the overworld but with many different features and biomes.
-  
-The dimension has been a major part of the modification since the beginning. Though many different ecosystems are planned currently there are just plains and one forest type added.
+# 💬 OVERVIEW
+Eldenmoor is a dimension that players enter after defeating a witch. 
+It's an alternate universe similar to the Overworld, but with unique features and biomes. 
+This dimension has been a core element of the mod since the beginning, and there's still a lot planned for it. 
+I've been working on these updates both on and off-camera.
 
 # ⛰ BIOMES
-Each release there will be a few more [biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes) focused on part of the development cycle. Many biomes will have variants for that biome type, for example, flower plains, flower shrub plains, grass plains, and grass shrub plains are all plains biomes.
-
-## BIOMES
-- [x] Flower Plains
-- [x] Flower Shrub Plains
-- [x] Grass Plains
-- [x] Grass Shrub Plains
-- [x] Piruff Forest
-- [x] Piruff Woods
-- [x] Volcanic
+Each biome in Eldenmoor is hand-crafted with custom blocks and designed with meticulous detail. 
+Biomes play a crucial role in any dimension, and many are planned to mimic those of the Overworld. 
+You can find a complete list of the added biomes on the [Eldenmoor Biome](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes) page.
 
 # ⚙ MECHANICS
 Eldenmoor has some advanced mechanics that make up the ecosystem of the entire world. 
@@ -29,38 +23,7 @@ Also, some of these features expand into the base game.
 | Wind | Wind has been added to each world which has wind direction, and wind speed, wind is also a modifier for temperature. |
 
 # 🌽 CROPS
-Crops are planned for a future version
+Crops are planned for a future version.
 
 # 🍚 Foods
-When it comes to food crops will only get you so far. Food can be placed in proper storage areas such as fridges, cold storage, or depending on the type of item in dry storage. Food will have timers and spoil over time, so it's important to make use of the resource while you can and store it in proper storage for the item. Placing something that will spoil quickly such as cooked food, or raw food in dry storage will rot faster than in cold storage or a fridge. Even then though it will still rot over time just at a slower pace.
-
-## PLANNED FOODS
-
-### LEVEL 0 FOODS
-- [ ] Cooked Rice
-- [ ] Baked Corn
-- [ ] Gourd Juice
-- [ ] Raw Bison
-- [ ] Raw Coyote
-- [ ] Raw Prairie Dog
-
-### LEVEL 1 FOODS
-- [ ] Rice and Corn
-- [ ] Rice and Veggie Stew
-
-### LEVEL 2 FOODS
-- [ ] Cooked Bison
-- [ ] Cooked Coyote
-- [ ] Cooked Prairie Dog
-
-### LEVEL 3 FOODS
-- [ ] Rice and Bison Stew
-- [ ] Corn and Coyote Stew
-
-### LEVEL 4 FOODS
-- [ ] Bison Ribs
-- [ ] Meat Dish (Plains)
-
-### LEVEL 5 FOODS
-- [ ] Gourd Pie
-- [ ] Gourd Tart
+Food is planned for a future version.
