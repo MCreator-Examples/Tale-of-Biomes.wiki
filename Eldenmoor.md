@@ -9,7 +9,7 @@ I've been working on these updates both on and off-camera.
 # ⛰ BIOMES
 Each biome in Eldenmoor is hand-crafted with custom blocks and designed with meticulous detail. 
 Biomes play a crucial role in any dimension, and many are planned to mimic those of the Overworld. 
-You can find a complete list of the added biomes on the [Eldenmoor Biome](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Eldenmoor-Biomes) page.
+You can find a complete list of the added biomes on the [Biome](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes) page.
 
 # ⚙ MECHANICS
 Eldenmoor has some advanced mechanics that make up the ecosystem of the entire world. 
