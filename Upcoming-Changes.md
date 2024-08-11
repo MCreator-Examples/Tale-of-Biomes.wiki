@@ -40,7 +40,8 @@
 # TASKS
 ### CROP DAMAGE SYSTEM
 - [x] Add rice crop water requirement.
-- [ ] Add rice crop light requirement.
+- [x] Add rice crop light requirement.
+- [ ] Add rice temperature requirement.
 - [ ] Add rice crop fertilizer requirement.
 - [ ] Add rice crop pH requirement.
 - [ ] Add rice crop diseases.
