@@ -19,6 +19,8 @@
 - Fixed some issues with the grass block spamming console.
 - Fixed issues with the old temperature system.
 - Fixed tall grass always dropping seeds.
+- Fixed issue with wooden sickels not working correctly.
+- Fixed issue where tall grass would not drop loot when broken by hand.
 
 ### CHANGES
 - Changed the creative tab ordering and organized the tabs.
@@ -32,6 +34,7 @@
 - Removed old temperature procedures, things may have broken.
 
 ### KNOWN ISSUES
+- Rice crops take damage on day two.
 - The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
 
 ### NOTES
