@@ -34,6 +34,7 @@
 - Removed old temperature procedures, things may have broken.
 
 ### KNOWN ISSUES
+- There is no way to replenish thirst.
 - Rice crops take damage on day two.
 - The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
 
