@@ -11,6 +11,7 @@
 - Added local temperature support for blocks, players and entities.
 - Added settings config file with some temperature settings.
 - Added placement condition for Moss Carpet so that it helps with mining Piriff trees.
+- Added Rose Quartz Block, Rose Quartz Budding, and Rose Quartz Cluster.
 
 ### FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
