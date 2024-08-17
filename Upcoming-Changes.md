@@ -12,6 +12,8 @@
 - Added settings config file with some temperature settings.
 - Added placement condition for Moss Carpet so that it helps with mining Piriff trees.
 - Added Rose Quartz Block, Rose Quartz Budding, and Rose Quartz Cluster.
+- Added Piruff Cup, and Piruff Water Cup.
+- Added Piruff Cup to the Basic Tool Table.
 
 ### FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
@@ -22,6 +24,7 @@
 - Fixed tall grass always dropping seeds.
 - Fixed issue with wooden sickels not working correctly.
 - Fixed issue where tall grass would not drop loot when broken by hand.
+- Fixed issue with dehydration damage damaging armor items.
 
 ### CHANGES
 - Changed the creative tab ordering and organized the tabs.
@@ -49,7 +52,7 @@
 # TASKS
 ### CROP DAMAGE SYSTEM
 - [x] Add rice crop water requirement.
-- [x] Add rice crop light requirement.
+- [ ] Add rice crop light requirement.
 - [ ] Add rice temperature requirement.
 - [ ] Add rice crop fertilizer requirement.
 - [ ] Add rice crop pH requirement.
