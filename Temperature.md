@@ -25,18 +25,18 @@ The temperature takes the base temperature and then changes the range randomly b
 Also, the dynamic min and max ranges are integers.
 The dynamic range will update every hour (1000 ticks) in-game.
 
-| Season | Base Temperature | Dynamic Min | Dynamic Max | Min Temperature | Max Temperature |
-| --- | --- | --- | --- | --- | --- |
-| Winter | 4 | -4 | 4 | 0 | 8 |
-| Spring | 10 | -4 | 5 | 6 | 15 |
-| Summer | 20 | -5 | 5 | 15 | 25 |
-| Autumn | 10 | -4 | 5 | 6 | 15 |
+| Season | Temperature |
+| --- | --- |
+| Winter | -5 |
+| Spring | 10 |
+| Summer | 20 |
+| Autumn | 10 |
 
 ## TIME
 Time is the second modifier for the temperature, this is added to the temperature for seasons with the other two modifiers. 
 The time-temperature changes the temperature based on 8 time periods in the game time. 
 Time updates every tick and has specific conditions to keep it on track so it does not get out of sync with the game time. 
-Note that the times below are based on game tick time.
+So that you know, the times below are based on game tick time.
 When temperature increases or decreases it does so based on the time between the start and end ticks.
 
 | Start Tick | IRL Time | End Tick | IRL Time | Target Temperature | Direction | Notes |
@@ -59,7 +59,7 @@ By default, the starting speed is located at 25 km/h.
 The maximum wind speed can reach 50 km/h.
 The lowest wind speed can be as low as 0 km/h. 
 If the temperature exceeds the min or max values it will set the temperature to the nearest correct value. 
-Lastly, the speed then is converted by the following math.
+Lastly, the speed is converted using the following math.
 
 ```
 worldWindTemperature = (0 - ((worldWindSpeed / worldMaxWindSpeed) * 5))
@@ -75,9 +75,9 @@ For the base temperature though for the world, it only takes into account thunde
 
 | Thundering | Raining | Temperature |
 | --- | --- | --- |
-| true | true | -6 |
-| true | false | -6 |
-| false | true | -3 |
+| true | true | -2 |
+| true | false | -2 |
+| false | true | -1 |
 | false | false | 0 |
 
 ## FINAL WORLD TEMPERATURE
