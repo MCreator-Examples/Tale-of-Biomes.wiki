@@ -14,6 +14,7 @@
 - Added Rose Quartz Block, Rose Quartz Budding, and Rose Quartz Cluster.
 - Added Piruff Cup, and Piruff Water Cup.
 - Added Piruff Cup to the Basic Tool Table.
+- Added config support for drink/food effects.
 
 ### FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
@@ -22,7 +23,7 @@
 - Fixed some issues with the grass block spamming console.
 - Fixed issues with the old temperature system.
 - Fixed tall grass always dropping seeds.
-- Fixed issue with wooden sickels not working correctly.
+- Fixed the issue of wooden sickels not working correctly.
 - Fixed issue where tall grass would not drop loot when broken by hand.
 - Fixed issue with dehydration damage damaging armor items.
 
@@ -36,10 +37,10 @@
 - Removed unused loot tables for Rice Crops.
 - Removed tile entity support for Grass Blocks.
 - Removed old temperature procedures, things may have broken.
+- Removed maximum light requirement for crops.
 
 ### KNOWN ISSUES
-- Rice crops take damage on day two.
-- The Volcanic biome has some pre-generation issues regarding features. May be a Minecraft-related issue.
+- The Volcanic biome has some pre-generation issues regarding features. It may be a Minecraft-related issue.
 
 ### NOTES
 - Tall grass now has a 1 in 8 chance of dropping rice seeds.
@@ -51,7 +52,7 @@
 # TASKS
 ### CROP DAMAGE SYSTEM
 - [x] Add rice crop water requirement.
-- [ ] Add rice crop light requirement.
+- [x] Add rice crop light requirement.
 - [ ] Add rice temperature requirement.
 - [ ] Add rice crop fertilizer requirement.
 - [ ] Add rice crop pH requirement.
