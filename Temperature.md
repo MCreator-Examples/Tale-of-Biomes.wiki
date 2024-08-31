@@ -65,6 +65,10 @@ Lastly, the speed is converted using the following math.
 worldWindTemperature = (0 - ((worldWindSpeed / worldMaxWindSpeed) * 5))
 ```
 
+| Min Temperature | Max Temperature |
+| --- | --- |
+| 0 | -5 |
+
 ## WEATHER
 The final global modifier is based on weather. 
 This has three conditions which is a static temperature drop which has a cooling effect on the environment. 
@@ -127,24 +131,29 @@ Players are assigned a global lifetime variable ``playerBiomeTemperature`` which
 Biome temperature relates to the 5 tags which are listed below with the assigned temperature values.
 | Temperature | Biome Tag |
 | --- | --- |
-| 10 | tale_of_biomes:temperature/hot |
-| 5 | tale_of_biomes:temperature/toasty |
-| 0 | tale_of_biomes:temperature/warm |
-| -5 | tale_of_biomes:temperature/chilly |
-| -10 | tale_of_biomes:temperature/cold |
+| 15 | tale_of_biomes:temperature/hot |
+| 10 | tale_of_biomes:temperature/toasty |
+| 5 | tale_of_biomes:temperature/warm |
+| 0 | tale_of_biomes:temperature/chilly |
+| -5 | tale_of_biomes:temperature/cold |
 
 ## HEIGHT
 ### TEMPERATURE
 Height temperature changes 1 value every 10 blocks and is based on three parts.
 - Above sea level
-- Between Y=62 and Y=32
-- And below Y=31
+- Between Y=62 and Y=2
+- And below Y=1
 
 | Part | Change | Notes |
 | --- | --- | --- |
-| Above Y=63 | -1 per 10 blocks | Temperature colder the higher the player is |
-| Between Y=62 and Y=32 | -1 per 10 blocks | Temperature gets colder the deeper you go down. |
-| Below Y=31 | +1 per 10 blocks | The temperature gets hotter the deeper you go down. |
+| Above Y=63 | -1 per 30 blocks | Temperature colder the higher the player is |
+| Between Y=62 and Y=2 | -1 per 30 blocks | Temperature gets colder the deeper you go down. |
+| Below Y=1 | +1 per 30 blocks | The temperature gets hotter the deeper you go down. |
+
+As of 0.10.0-Indev height temperature is also capped between ranges before the snow script is run.
+| Minimum Cap | Maximum Cap |
+| --- | --- |
+| 10 | -10 |
 
 ### SNOWING WEATHER
 As mentioned above I added a script to take care of biomes that snow at specific layers in the world when it rains. 
@@ -156,20 +165,21 @@ Below is a quick chart based on this wiki [page for snowfall](https://minecraft.
 
 | Min Y Level | Condition | Temperature | Biome Tag |
 | --- | --- | --- | --- |
-| 320 | Raining | -3 | tale_of_biomes:temperature/hot |
-| 193 | Raining | -3 | tale_of_biomes:temperature/toasty |
-| 153 | Raining | -3 | tale_of_biomes:temperature/warm |
-| 113 | Raining | -3 | tale_of_biomes:temperature/chilly |
-| -64 | Raining | -3 | tale_of_biomes:temperature/cold |
+| 320 | Raining | -1 | tale_of_biomes:temperature/hot |
+| 193 | Raining | -1 | tale_of_biomes:temperature/toasty |
+| 153 | Raining | -1 | tale_of_biomes:temperature/warm |
+| 113 | Raining | -1 | tale_of_biomes:temperature/chilly |
+| -64 | Raining | -1 | tale_of_biomes:temperature/cold |
 
 If the biome is not in any of the tags listed above biomes are then categorized under Minecraft's biome temperature.
 | Min Y Level | Condition | ToB Temperature | Min Temperature | Max Temperature |
 | --- | --- | --- | --- | --- |
-| 320 | Raining | -3 | > 1.6 | ≤ 2.0 |
-| 193 | Raining | -3 | > 0.8 | ≤ 1.6 |
-| 153 | Raining | -3 | ≥ -0.8 | ≤ 0.8 |
-| 113 | Raining | -3 | ≥ -1.6 | < -0.8 |
-| -64 | Raining | -3 | ≥ -2 | < -1.6 |
+| 320 | Raining | -1 | > 1.6 | ≤ 2.0 |
+| 193 | Raining | -1 | > 0.8 | ≤ 1.6 |
+| 153 | Raining | -1 | ≥ -0.8 | ≤ 0.8 |
+| 113 | Raining | -1 | ≥ -1.6 | < -0.8 |
+| -64 | Raining | -1 | ≥ -2 | < -1.6 |
+
 
 # MOD SUPPORT
 Mod support is made easy! Three types of things are supported. Blocks, Entities and Players.
