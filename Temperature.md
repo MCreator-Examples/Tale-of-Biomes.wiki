@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> The temperature system still needs balancing as temperatures are not reliable.  
+> This will take time to work on and needs to be done before rice crops can be continued.
+
 # OVERVIEW
 As of 0.10.0-Indev, the temperature system has been redesigned completely. 
 Two layers make up the temperature, mainly because some things need to be in a local layer of the game. 
