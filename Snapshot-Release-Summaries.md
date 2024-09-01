@@ -1,3 +1,6 @@
+# Indev 0.10.0 Snapshot (September 1, 2024)
+New additions include Piruff Sticks from Piruff Leaves, crop and temperature settings, rice crop mechanics, and Rose Quartz items. Piruff Cups were added with tool table integration, along with config support for drink/food effects. Fixes addressed issues with grass blocks, Piruff Vines, Leaves, the temperature system, drops, tools, and damage. Changes were made to creative tab order, grass generation speed, and the temperature system, with some registry names updated. Unused loot tables, tile entity support, old temperature procedures, and max light requirements for crops were removed. Known issues involve Volcanic biome pre-generation. Additional notes include tall grass dropping rice seeds, Moss Carpet placement, and upcoming temperature config updates (#111).
+
 # Indev 0.9.0 Snapshot (August 4, 2024)
 New volcanic biome features have been added, along with a jigsaw structure for Prairie Dog Dens. Basic mechanics for a thirst system have been introduced, including a new overlay for thirst bar icons. The old volcanic biome features have been removed, and a fix has been implemented for Prairie Dogs that could previously walk while in the standing state. However, there is a known issue where crops are not growing at the moment.
 
