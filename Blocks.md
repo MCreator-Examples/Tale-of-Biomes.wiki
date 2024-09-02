@@ -34,12 +34,12 @@
 ## SOIL
 - Clay
 - Dirt
-- Fertile Soil
+- [Fertile Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Fertile-Soil)
 - Grass Block
 - Gravel
 - Packed Dirt
 - Sand
-- Tilled Soil
+- [Tilled Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Tilled-Soil)
 
 ## WOOD
 - Piruff Button
