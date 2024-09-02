@@ -16,4 +16,4 @@ Rocks can also appear on Tilled Soil as time passes. Like weeds, rocks hinder th
 To ensure healthy plant growth, it's crucial to apply fertilizer to Tilled Soil before planting. Fertilizer enriches the soil, providing essential nutrients that the pH level can break down, creating a more favorable environment for crop growth.
 
 # pH
-The pH level of Tilled Soil plays a key role in breaking down fertilizer, which in turn boosts the growth of crops. However, this beneficial effect is nullified if weeds or rocks are present, as they interfere with the soil’s ability to nourish the plants.
+The pH level of Tilled Soil plays a key role in breaking down fertilizer, which in turn boosts the growth of crops. However, this beneficial effect is nullified if weeds or rocks are present, as they interfere with the soil’s ability to nourish the plants. It's crucial to apply quicklime to Tilled Soil before planting.
