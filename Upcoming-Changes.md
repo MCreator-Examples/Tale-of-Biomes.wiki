@@ -6,6 +6,7 @@
 - Added damage mechanics support for the new block states.
 - Added rice crop critical temperature range.
 - Added rice crop growth temperature range.
+- Added Piruff Door item texture.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 ### FIXED
