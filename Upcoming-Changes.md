@@ -15,6 +15,7 @@
 - Fixed generation issue in some biomes for tall grass.
 - Fixed issue with rice crop light damage script.
 - Fixed issue where volcanic deltas and pillars could generate on top of foliage features such as Piruff trees.
+- (*) Fixed issue with seasons changing every night. (Testing still needed!)
 ### NOTES
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
 - Fertile Soil uses tale_of_biomes:generation/dirt for block replacement tags.
