@@ -7,6 +7,7 @@
 - Added rice crop critical temperature range.
 - Added rice crop growth temperature range.
 - Added Piruff Door item texture.
+- Added spawn point to the player when they enter Eldenmoor.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 ### FIXED
