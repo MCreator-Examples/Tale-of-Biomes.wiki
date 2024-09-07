@@ -7,7 +7,9 @@
 - Added rice crop critical temperature range.
 - Added rice crop growth temperature range.
 - Added Piruff Door item texture.
-- Added spawn point to the player when they enter Eldenmoor.
+- Added spawn point for the player when they enter Eldenmoor.
+- Added support for stripping Tale of Biomes logs.
+- Added item and block tags for logs, logs/bark, and logs/stipped.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 ### FIXED
@@ -24,3 +26,4 @@
 - Crops outside the critical temperature range will take damage after the critical temperature time has run out.
 - Crops between the growth range and critical range will not grow.
 - Crops between the temperature growth range will grow.
+- Logs that are being stripped will spawn break particles of the stripped block to make it look like shavings.
