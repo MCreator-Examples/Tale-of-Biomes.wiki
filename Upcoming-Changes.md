@@ -22,7 +22,8 @@
 - Fixed issue with rice crop light damage script.
 - Fixed an issue where volcanic deltas and pillars could be generated on top of foliage features such as Piruff trees.
 - Fixed an issue with seasons changing every night.
-- Fixed custom beds resetting the time back to the first day when players use them.
+- Fixed custom beds reset the time back to the first day players use them.
+- Fixed kiln recipe crashing when no recipe was valid.
 ### NOTES
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
 - Fertile Soil uses tale_of_biomes:generation/dirt for block replacement tags.
