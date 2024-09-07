@@ -15,6 +15,7 @@
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
+- Changes the names of some bed block procedures.
 ### FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
