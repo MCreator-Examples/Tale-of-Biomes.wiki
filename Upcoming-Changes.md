@@ -26,4 +26,3 @@
 - Crops outside the critical temperature range will take damage after the critical temperature time has run out.
 - Crops between the growth range and critical range will not grow.
 - Crops between the temperature growth range will grow.
-- Logs that are being stripped will spawn break particles of the stripped block to make it look like shavings.
