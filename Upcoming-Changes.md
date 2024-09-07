@@ -10,14 +10,18 @@
 - Added spawn point for the player when they enter Eldenmoor.
 - Added support for stripping Tale of Biomes logs.
 - Added item and block tags for logs, logs/bark, and logs/stipped.
+- Added a new command called /toba run player customSleep command.
+- Added custom bed support for clearing the weather for 1 to 7 days.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
+- PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
 ### FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
 - Fixed issue with rice crop light damage script.
-- Fixed issue where volcanic deltas and pillars could generate on top of foliage features such as Piruff trees.
-- (*) Fixed issue with seasons changing every night. (Testing still needed!)
+- Fixed an issue where volcanic deltas and pillars could be generated on top of foliage features such as Piruff trees.
+- Fixed an issue with seasons changing every night.
+- Fixed custom beds resetting the time back to the first day when players use them.
 ### NOTES
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
 - Fertile Soil uses tale_of_biomes:generation/dirt for block replacement tags.
@@ -26,3 +30,4 @@
 - Crops outside the critical temperature range will take damage after the critical temperature time has run out.
 - Crops between the growth range and critical range will not grow.
 - Crops between the temperature growth range will grow.
+- Custom beds will now add time rather than set time to keep time progression going.
