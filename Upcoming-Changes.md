@@ -13,6 +13,8 @@
 - Added a new command called /toba run player customSleep command.
 - Added custom bed support for clearing the weather for 1 to 7 days.
 - Added item called Rose Quartz Shards.
+- Added a new crafting station called Crafting Table
+- Added new ToB Crafting Table recipes for the Basic Tool Table and Basic Stone Table.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
@@ -26,7 +28,10 @@
 - Fixed an issue with seasons changing every night.
 - Fixed custom beds reset the time back to the first day players use them.
 - Fixed kiln recipe crashing when no recipe was valid.
+### REMOVED
+- Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 ### NOTES
+- Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
 - Fertile Soil uses tale_of_biomes:generation/dirt for block replacement tags.
 - The wind direction will change every 12000 ticks to a new random direction.
