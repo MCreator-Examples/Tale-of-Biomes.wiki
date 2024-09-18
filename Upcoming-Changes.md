@@ -12,10 +12,13 @@
 - Added item and block tags for logs, logs/bark, and logs/stipped.
 - Added a new command called /toba run player customSleep command.
 - Added custom bed support for clearing the weather for 1 to 7 days.
+- Added item called Rose Quartz Shards.
+- Added a config file for fluid and food effects.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
 - Changes the names of some bed block procedures.
+- Rose Quartz Clusters now drop Rose Quartz Shards.
 ### FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
