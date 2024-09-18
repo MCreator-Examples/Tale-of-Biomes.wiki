@@ -13,7 +13,6 @@
 - Added a new command called /toba run player customSleep command.
 - Added custom bed support for clearing the weather for 1 to 7 days.
 - Added item called Rose Quartz Shards.
-- Added a config file for fluid and food effects.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
