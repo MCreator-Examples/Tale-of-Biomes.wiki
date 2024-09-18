@@ -30,7 +30,7 @@ Before 0.11.0-Indev it was possible to craft basic tool tables in the player's i
   
 As of 0.11.0-Indev, the player can craft a Tale of Biomes [Crafting Table](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting-Table) using logs which then can craft the following recipes.
   
-![basic_tool_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/019373b7-4fa5-4a2e-97ee-e1a13d553694)
+![basic_tool_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/recipes/mod/crafting_table/basic_tool_table_recipe.png?raw=true)
 
 - Eldenmoor Planks
   - And blocks under the ``tale_of_biomes:planks/eldenmoor`` item tag.
