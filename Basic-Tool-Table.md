@@ -26,7 +26,9 @@ The following tools can be made in the same station.
 - [x] Stone Piruff tools and parts
 
 # 🔧 CRAFTING
-The station can be crafted in your player inventory crafting station using the following recipe.  
+Before 0.11.0-Indev it was possible to craft basic tool tables in the player's inventory.  
+  
+As of 0.11.0-Indev, the player can craft a Tale of Biomes crafting table using logs which then can craft the following recipes.
   
 ![basic_tool_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/019373b7-4fa5-4a2e-97ee-e1a13d553694)
 
