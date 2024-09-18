@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to R-0.7.0-INDEV.  
+> This page is updated to 0.11.0-INDEV.  
 > Older versions may be different.
 
 # 📖 OVERVIEW
@@ -19,7 +19,9 @@ This station supports the following material types.
 - [x] Shale
 
 # 🔧 CRAFTING
-The station can be crafted in your player inventory crafting station using the following recipe.  
+Before 0.11.0-Indev it was possible to craft basic tool tables in the player's inventory.  
+  
+As of 0.11.0-Indev, the player can craft a Tale of Biomes crafting table using logs which then can craft the following recipes.
   
 ![basic_stone_table_recipe](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/8f191693-c3b2-43fe-aa2c-fe0aa94ae403)
 
@@ -29,11 +31,14 @@ The station can be crafted in your player inventory crafting station using the f
   - And blocks under the ``tale_of_biomes:logs/eldenmoor`` item tag.
 
 # 📑 CHANGELOG
-- **R-0.5.0-INDEV**
+- **0.5.0-INDEV**
   - Added block for the Basic Stone Table.
-- **R-0.7.0-INDEV**
+- **0.7.0-INDEV**
   - Added recipe helper to the Basic Stone Table.
   - Added Basalt block recipes to the Basic Stone Table.
   - Added Marble block recipes to the Basic Stone Table.
   - Added Shale block recipes to the Basic Stone Table.
   - Added tag cycle support for the Basic Stone Table recipe helper.
+- **0.11.0-INDEV**
+  - Removed vanilla crafting recipe support.
+  - Added ToB Crafting Table support.
