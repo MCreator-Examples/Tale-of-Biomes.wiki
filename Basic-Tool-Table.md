@@ -38,14 +38,17 @@ As of 0.11.0-Indev, the player can craft a Tale of Biomes crafting table using l
   - And blocks under the ``tale_of_biomes:logs/eldenmoor`` item tag.
 
 # 📑 CHANGELOG
-- **R-0.2.0-INDEV**
+- **0.2.0-INDEV**
   - Added block for the Basic Tool Table.
   - Added Stone Piruff tools for axes, hoes, pickaxes, shovels and swords.
   - Added parts for Stone axe, hoe, pickaxe, shovel, sword heads and Piruff grip.
-- **R-0.3.0-INDEV**
+- **0.3.0-INDEV**
   - Added Stone Piruff Sickle Tool and head.
-- **R-0.4.0-INDEV**
+- **0.4.0-INDEV**
   - Added recipe helper to the GUI.
-- **R-0.7.0-INDEV**
+- **0.7.0-INDEV**
   - Added tag cycle support for the Basic Tool Table recipe helper.
   - Added Wooden Piruff tools and tool heads.
+- **0.11.0-INDEV**
+  - Removed vanilla crafting recipe.
+  - Added ToB Crafting Table recipe.
