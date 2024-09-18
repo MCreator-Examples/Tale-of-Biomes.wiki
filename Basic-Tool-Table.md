@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to R-0.7.0-INDEV.  
+> This page is updated to 0.11.0-INDEV.  
 > Older versions may be different.
 
 # 📖 OVERVIEW
