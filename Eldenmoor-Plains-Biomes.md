@@ -22,10 +22,10 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
 | Generation Setting | Min | Max |
 | --- | --- | --- |
 | Temperature range | -0.2 | 0.2 |
-| Humidity range | -0.2 | 0.2 |
-| Continentalness range | 0.0 | 0.25 |
-| Erosion range | 0.0 | 0.2 |
-| Weirdness range | -0.5 | 0.5 |
+| Humidity range | -1.0 | -0.5 |
+| Continentalness range | -0.15 | 0.25 |
+| Erosion range | -1.0 | -0.6 |
+| Weirdness range | -1.0 | 1.0 |
 
 ### FEATURES
 | Feature | Details |
@@ -58,10 +58,10 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
 | Generation Setting | Min | Max |
 | --- | --- | --- |
 | Temperature range | -0.2 | 0.2 |
-| Humidity range | -0.2 | 0.2 |
-| Continentalness range | 0.15 | 0.4 |
-| Erosion range | 0.0 | 0.4 |
-| Weirdness range | -0.5 | 0.5 |
+| Humidity range | -0.5 | 0.0 |
+| Continentalness range | -0.15 | 0.25 |
+| Erosion range | -1.0 | -0.6 |
+| Weirdness range | -1.0 | 1.0 |
 
 ### FEATURES
 | Feature | Details |
@@ -93,10 +93,10 @@ This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abun
 | Generation Setting | Min | Max |
 | --- | --- | --- |
 | Temperature range | -0.2 | 0.2 |
-| Humidity range | -0.2 | 0.2 |
-| Continentalness range | 0.0 | 0.25 |
-| Erosion range | 0.2 | 0.6 |
-| Weirdness range | -0.5 | 0.5 |
+| Humidity range | 0.0 | 0.5 |
+| Continentalness range | -0.15 | 0.25 |
+| Erosion range | -1.0 | -0.6 |
+| Weirdness range | -1.0 | 1.0 |
 
 ### FEATURES
 | Feature | Details |
@@ -129,10 +129,10 @@ This subtype has rare Priuff Trees, grass, rose shrubs, fertile soil, and an abu
 | Generation Setting | Min | Max |
 | --- | --- | --- |
 | Temperature range | -0.2 | 0.2 |
-| Humidity range | -0.2 | 0.2 |
-| Continentalness range | 0.15 | 0.4 |
-| Erosion range | 0.2 | 0.6 |
-| Weirdness range | -0.5 | 0.5 |
+| Humidity range | 0.5 | 1.0 |
+| Continentalness range | -0.15 | 0.25 |
+| Erosion range | -1.0 | -0.6 |
+| Weirdness range | -1.0 | 1.0 |
 
 ### FEATURES
 | Feature | Details |
