@@ -19,6 +19,8 @@
 - Added new biomes that specify the dimension name in their registry eg: eldenmoor_grass_plains
 - Added Piruff Barrel
 - Added Piruff Barrel Inventory
+- Added a feature to make some items spoil over time in barrels.
+- Added inventory space counter to the barrel.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
