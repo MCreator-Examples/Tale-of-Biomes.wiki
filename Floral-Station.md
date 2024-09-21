@@ -6,7 +6,7 @@
 The Floral Station is a station that is used to make flower-related things such as flower pots, vases, planters, window boxes, flower beds, and many other things related to flowers.
 
 # 🧪 Planned Features
-## CORE FEATURES
+## Core Features
 - [ ] Recipe Helper
 - [ ] 3x3 Crafting Grid
 
