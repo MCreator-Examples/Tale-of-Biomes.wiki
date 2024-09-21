@@ -3,6 +3,8 @@
 This biome is lush with grass, and sometimes flowers and bushes. You can find crops in this biome with some entities in their natural habitats.
 
 ## Grass Plains
+![Grass Plains](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_grass_plains.png?raw=true)
+
 This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tall grass. Prairie Dogs also have dens in this biome.
 
 ### Properties
@@ -34,6 +36,8 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
   - Max: 1.0
 
 ## Flower Plains
+![Flower Plains](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_flower_plains.png?raw=true)
+
 This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tall grass and flowers. Prairie Dogs also have dens in this biome.
 
 ### Properties
@@ -65,6 +69,8 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
   - Max: 1.0
 
 ## Grass Shrub Plains
+![Grass Shrub Plains](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_grass_shrub_plains.png?raw=true)
+
 This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abundance of tall grass. Prairie Dogs also have dens in this biome.
 
 ### Properties
@@ -96,6 +102,8 @@ This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abun
   - Max: 1.0
 
 ## Flower Shrub Plains
+![Flower Shrub Plains](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_flower_shrub_plains.png?raw=true)
+
 This subtype has rare Priuff Trees, grass, rose shrubs, fertile soil, and abundant tall grass and flowers. Prairie Dogs also have dens in this biome.
 
 ### Properties
