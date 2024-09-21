@@ -6,6 +6,7 @@ These biomes are mysterious and have a made-up name, they provide lots of Piruff
 This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
+- Registry: eldenmoor_piruff_forest
 - Name: Piruff Forest
 - Rain probability: 0.5
 - Climate temperature: 0.5
@@ -36,6 +37,7 @@ This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an 
 This subtype has large Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
+- Registry: eldenmoor_piruff_woods
 - Name: Piruff Woods
 - Rain probability: 0.5
 - Climate temperature: 0.5
