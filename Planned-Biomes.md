@@ -1,13 +1,58 @@
-# OVERVIEW
-Eldenmoor will get more biomes as the mod develops. Some examples are found below.
-## PLANNED BIOME
-- [ ] Arctics
-- [ ] Deserts
-- [ ] Forests
-- [ ] Jungles
-- [ ] Mountains
-- [ ] Oceans
-- [ ] Plains
-- [ ] Savannahs
-- [ ] Swamps
-- [ ] Themed Biomes
+# Overview
+It takes a lot of time to make good biomes and features for them, I don't want to rush each biome I rather take as much time until I feel the biome is good enough and make the next one. Below is a general outline for Eldenmoor biomes.
+## Planned Biomes
+- Arctic
+  - [ ] Arctic Plains
+  - [ ] Arctic Rockies
+- Birch Forest
+  - [ ] Birch Forest
+  - [ ] Birch Woods
+- Cedar Forest
+  - [ ] Cedar Forest
+  - [ ] Cedar Woods
+  - [ ] Cold Cedar Forest
+  - [ ] Cold Cedar Woods
+- Deserts
+  - [ ] Sandy Desert
+  - [ ] Shrub Desert
+  - [ ] Rocky Desert
+  - [ ] Cactus Desert
+- Jungle
+  - [ ] Rainforest
+  - [ ] Sparse Jungle
+  - [ ] Tropical Jungle
+- Maple Forest
+  - [ ] Maple Forest
+  - [ ] Maple Woods
+- Mountains
+  - [ ] Bolder Mountain
+  - [ ] Pine Mountain
+  - [ ] Rocky Mountain
+  - [ ] Snowy Mountain
+- Oak Forest
+  - [ ] Oak Forest
+  - [ ] Oak Woods
+- Oceans
+  - [ ] Coastal Ocean
+  - [ ] Deep Ocean
+- Pine Forest
+  - [ ] Pine Forest
+  - [ ] Pine Woods
+  - [ ] Cold Pine Forest
+  - [ ] Cold Pine Woods
+- Plains
+  - [x] Flower Plains
+  - [x] Flower Shrub Plains
+  - [x] Grass Plains
+  - [x] Grass Shrub Plains
+- Savannah
+  - [ ] Shruby Savannah
+  - [ ] Savannah Forest
+  - [ ] Rocky Savannah
+- Swamps
+  - [ ] Swamp
+  - [ ] Wetlands
+  - [ ] Mangrove
+- Themed Biomes
+  - [ ] Steampunk
+  - [ ] Foundry
