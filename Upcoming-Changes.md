@@ -17,6 +17,8 @@
 - Added new ToB Crafting Table recipes for the Basic Tool Table and Basic Stone Table.
 - Added beach feature to Eldenmoor biomes.
 - Added new biomes that specify the dimension name in their registry eg: eldenmoor_grass_plains
+- Added Piruff Barrel
+- Added Piruff Barrel Inventory
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
