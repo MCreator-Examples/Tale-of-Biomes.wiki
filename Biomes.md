@@ -1,4 +1,4 @@
-# 🗺 List Of Biomes
+# 🗺 List of Biomes
 ## Development
 - 🧪 [Planned Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Biomes)
 ## Eldenmoor
