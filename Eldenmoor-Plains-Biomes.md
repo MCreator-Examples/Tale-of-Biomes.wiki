@@ -6,6 +6,7 @@ This biome is lush with grass, and sometimes flowers and bushes. You can find cr
 This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tall grass. Prairie Dogs also have dens in this biome.
 
 ### Properties
+- Registry: eldenmoor_grass_plains
 - Name: Grass Plains
 - Rain probability: 0.5
 - Climate temperature: 0.5
@@ -36,6 +37,7 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
 This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tall grass and flowers. Prairie Dogs also have dens in this biome.
 
 ### Properties
+- Registry: eldenmoor_flower_plains
 - Name: Flower Plains
 - Rain probability: 0.5
 - Climate temperature: 0.5
@@ -66,6 +68,7 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
 This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abundance of tall grass. Prairie Dogs also have dens in this biome.
 
 ### Properties
+- Registry: eldenmoor_grass_shrub_plains
 - Name: Grass Shrub Plains
 - Rain probability: 0.5
 - Climate temperature: 0.5
@@ -96,6 +99,7 @@ This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abun
 This subtype has rare Priuff Trees, grass, rose shrubs, fertile soil, and abundant tall grass and flowers. Prairie Dogs also have dens in this biome.
 
 ### Properties
+- Registry: eldenmoor_flower_shrub_plains
 - Name: Flower Shrub Plains
 - Rain probability: 0.5
 - Climate temperature: 0.5
