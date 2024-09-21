@@ -3,6 +3,8 @@
 These biomes are mysterious and have a made-up name, they provide lots of Piruff wood with many uses. The biomes also contain Ghost berries which can give the player a limited time of the invisibility effect and some food.
 
 ## Piruff Forest
+![Piruff Forest](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_piruff_forest.png?raw=true)
+
 This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
@@ -34,6 +36,8 @@ This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an 
   - Max: 1.0
 
 ## Piruff Woods
+![Piruff Woods](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_piruff_woods.png?raw=true)
+
 This subtype has large Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
