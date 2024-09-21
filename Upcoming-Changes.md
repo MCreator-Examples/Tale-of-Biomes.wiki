@@ -30,6 +30,7 @@
 - Moss carpet and block no longer use foliage colours.
 - Cliff feature now generates more efficiently though still has a mild impact on chunk generation time.
 - Prairie Dogs now spawn in plains biomes naturally.
+- Prairie Dogs will now despawn when idling.
 ### FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
