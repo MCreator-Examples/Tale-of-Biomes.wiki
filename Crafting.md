@@ -1,4 +1,4 @@
-# 📚 LIST OF CRAFTING STATIONS
+# 📚 List of Crafting Stations
 | Icon | Page |
 | --- | --- |
 | 📚 | [Crafting Table](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Crafting-Table) |
