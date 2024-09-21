@@ -15,11 +15,15 @@
 - Added item called Rose Quartz Shards.
 - Added a new crafting station called Crafting Table
 - Added new ToB Crafting Table recipes for the Basic Tool Table and Basic Stone Table.
+- Added beach feature to Eldenmoor biomes.
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
 - Changes the names of some bed block procedures.
 - Rose Quartz Clusters now drop Rose Quartz Shards.
+- Changed moss block and carpet texture.
+- Moss carpet and block no longer use foliage colours.
+- Cliff feature now generates more efficiently though still has a mild impact on chunk generation time.
 ### FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
@@ -31,6 +35,7 @@
 ### REMOVED
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 ### NOTES
+- Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
 - Fertile Soil uses tale_of_biomes:generation/dirt for block replacement tags.
