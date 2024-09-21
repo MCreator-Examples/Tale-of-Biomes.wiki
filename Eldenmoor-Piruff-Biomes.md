@@ -1,9 +1,9 @@
 # 🌲 Piruff Biomes
 ## Biome Description
-This biome is lush with grass, and sometimes flowers and bushes. You can find crops in this biome with some entities in their natural habitats.
+These biomes are mysterious and have a made-up name, they provide lots of Piruff wood with many uses. The biomes also contain Ghost berries which can give the player a limited time of the invisibility effect and some food.
 
 ## Piruff Forest
-This subtype has small Priuff Trees, grass, fertile soil, and an abundance of tall grass.
+This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
 - Name: Piruff Forest
@@ -33,7 +33,7 @@ This subtype has small Priuff Trees, grass, fertile soil, and an abundance of ta
   - Max: 1.0
 
 ## Piruff Woods
-This subtype has large Priuff Trees, grass, fertile soil, and an abundance of tall grass.
+This subtype has large Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
 - Name: Piruff Woods
