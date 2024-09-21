@@ -16,6 +16,7 @@
 - Added a new crafting station called Crafting Table
 - Added new ToB Crafting Table recipes for the Basic Tool Table and Basic Stone Table.
 - Added beach feature to Eldenmoor biomes.
+- Added new biomes that specify the dimension name in their registry eg: eldenmoor_grass_plains
 ### CHANGES
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
@@ -32,8 +33,10 @@
 - Fixed an issue with seasons changing every night.
 - Fixed custom beds reset the time back to the first day players use them.
 - Fixed kiln recipe crashing when no recipe was valid.
+- Fixed issue with shrubs not generating as much as they should have.
 ### REMOVED
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
+- Removed old biomes.
 ### NOTES
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
