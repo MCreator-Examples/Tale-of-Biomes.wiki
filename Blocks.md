@@ -1,11 +1,11 @@
-# 🧱 LIST OF BLOCKS
-## DECORATIONS
+# 🧱 List of Blocks
+## Decorations
 - Beds
 - Flower Pot
 - [Lantern](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Lantern)
 - Tool Blocks
 
-## STONE
+## Stone
 - Basalt
 - Bricks
 - Cobbled Basalt
@@ -31,7 +31,7 @@
 - Shale Fossil
 - Stone
 
-## SOIL
+## Soil
 - Clay
 - Dirt
 - [Fertile Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Fertile-Soil)
@@ -41,7 +41,7 @@
 - Sand
 - [Tilled Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Tilled-Soil)
 
-## WOOD
+## Wood
 - Piruff Button
 - Piruff Door
 - Piruff Fence
@@ -56,7 +56,7 @@
 - Stripped Piruff Log
 - Stripped Piruff Wood
 
-## PLANTS
+## Plants
 - Flowers
 - Ghost Bush
 - Hay Grass
