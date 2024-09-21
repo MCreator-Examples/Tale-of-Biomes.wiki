@@ -28,7 +28,7 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
   - Max: 0.25
 - Erosion range:
   - Min: -1.0
-  - Max: -0.6
+  - Max: 1.0
 - Weirdness range:
   - Min: -1.0
   - Max: 1.0
@@ -59,7 +59,7 @@ This subtype has rare Priuff Trees, grass, fertile soil, and an abundance of tal
   - Max: 0.25
 - Erosion range:
   - Min: -1.0
-  - Max: -0.6
+  - Max: 1.0
 - Weirdness range:
   - Min: -1.0
   - Max: 1.0
@@ -90,7 +90,7 @@ This subtype has rare Priuff Trees, grass, ivy shrubs, fertile soil, and an abun
   - Max: 0.25
 - Erosion range:
   - Min: -1.0
-  - Max: -0.6
+  - Max: 1.0
 - Weirdness range:
   - Min: -1.0
   - Max: 1.0
@@ -121,7 +121,7 @@ This subtype has rare Priuff Trees, grass, rose shrubs, fertile soil, and abunda
   - Max: 0.25
 - Erosion range:
   - Min: -1.0
-  - Max: -0.6
+  - Max: 1.0
 - Weirdness range:
   - Min: -1.0
   - Max: 1.0
