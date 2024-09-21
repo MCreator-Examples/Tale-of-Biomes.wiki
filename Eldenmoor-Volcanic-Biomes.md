@@ -2,7 +2,9 @@
 ## Biome Description
 These biomes consist of basalt blocks and lava, which are voids of much life but can be a source of resources.
 
-## Piruff Forest
+## Volcanic
+![Volcanic](https://github.com/MCreator-Examples/Tale-of-Biomes/blob/latest/wiki/images/biomes/eldenmoor_volcanic.png?raw=true)
+
 This subtype has small Priuff Trees, grass, fertile soil, ghost berries, and an abundance of tall grass.
 
 ### Properties
