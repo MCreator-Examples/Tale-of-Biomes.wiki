@@ -1,4 +1,4 @@
-# 💎 LIST OF MINERALS
+# 💎 List of Minerals
 ## Natural
 - [Coal](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Coal)
 - [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
