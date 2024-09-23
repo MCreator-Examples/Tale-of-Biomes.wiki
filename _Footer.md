@@ -1,4 +1,4 @@
-# Tale of Biomes - Wiki Categories
+# TALE OF BIOMES - WIKI CATEGORIES
 | | | | | |
 | --- | --- | --- | --- | --- |
 | 👑 Armor | 🗺 [Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Biomes) | 🧱 [Blocks](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Blocks) | 💬 [Commands](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Commands) | 📝 Config |
