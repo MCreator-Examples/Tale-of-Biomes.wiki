@@ -2,20 +2,11 @@
 If you are looking for a [Road Map](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map) check out the road map wiki page for the mod.
 
 # PLANED FEATURES
+## CONFIG FILES
+- [ ] Config support for crafting station Recipe Helper lists.
+
 ## BIOMES TYPES
-> Designing an entire biome type and its subtypes is a huge undertaking so it will take a ton of time to complete every one of these main types.
-> As a reference we are at episode 50 and I am only about 50% done with what I want to do for the plains biome subtypes.
-- [ ] Plains
-- [ ] Forests
-- [ ] Volcanic
-- [ ] Autumn
-- [ ] Mountains
-- [ ] Savanahs
-- [ ] Jungles
-- [ ] Deserts
-- [ ] Mushroom
-- [ ] Arctics
-- [ ] Oceans
+- [Planned Biomes](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Planned-Biomes)
 
 ## CORE FEATURES
 > Core features are things with long-term plans that will be developed constantly or take a lot of time to introduce.
