@@ -1,5 +1,5 @@
 # 💎 LIST OF MINERALS
-## Natural
+## NATURAL
 - [Coal](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Coal)
 - [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
 - Iron
@@ -7,7 +7,7 @@
 - Tin
 - Zinc
 
-## Manufactured
+## CRAFTED
 - Brass
 - Bronze
 - Steel
