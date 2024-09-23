@@ -21,7 +21,15 @@
 - Added Piruff Barrel Inventory
 - Added a feature to make some items spoil over time in barrels.
 - Added inventory space counter to the barrel.
+- Added a new GUI background for the Basic Stone Table.
+- Added support for shift-click crafting for the Basic Stone Table.
+- Added localization GUI title name for the Basic Stone Table
+- Added a new Recipe Helper icon for the Basic Stone Table
+- Added new button texture for navigating the Recipe Helper.
+- Added an output slot to the Recipe Helper.
 ### CHANGES
+- Changed how the Recipe Helper works with the Basic Stone Table.
+- Reworked procedures and recipes for the Basic Stone Table.
 - Fertile Soil now uses tags for block replacement and biome restrictions.
 - PlayerSleepsAtCustomBed is now run through function ticks to improve performance.
 - Changes the names of some bed block procedures.
