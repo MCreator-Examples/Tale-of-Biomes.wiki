@@ -1,37 +1,21 @@
-# 🧱 List of Blocks
-## Decorations
+# 🧱 LIST OF BLOCKS
+## DECORATIONS
 - Beds
 - Flower Pot
 - [Lantern](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Lantern)
 - Tool Blocks
 
-## Stone
-- Basalt
-- Bricks
-- Cobbled Basalt
-- Cobbled Limestone
-- Cobbled Marble
-- Cobbled Shale
-- Large Bricks
-- Limestone
-- Marble
-- Mossy Cobbled Basalt
-- Mossy Cobbled Marble
-- Mossy Cobbled Shale
-- Phosphorite Stone
-- Phosphorite Crystal
-- Polished Basalt
-- Polished Marble
-- Polished Shale
-- Quicklime Block
-- Rose Quartz Block
-- Rose Quartz Budding
-- Rose Quartz Cluster
-- Shale
-- Shale Fossil
-- Stone
+## STONE
+- Basalt Blocks
+- Brick Blocks
+- Limestone Blocks
+- Marble Blocks
+- Phosphorite Blocks
+- Rose Quartz Blocks
+- Shale Blocks
+- Stone Blocks
 
-## Soil
+## SOIL
 - Clay
 - Dirt
 - [Fertile Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Fertile-Soil)
@@ -41,22 +25,11 @@
 - Sand
 - [Tilled Soil](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Tilled-Soil)
 
-## Wood
-- Piruff Button
-- Piruff Door
-- Piruff Fence
-- Piruff Fence Gate
-- Piruff Log
+## WOOD
+- Piruff Logs
 - Piruff Planks
-- Piruff Pressure Plate
-- Piruff Slab
-- Piruff Stairs
-- Piruff Trapdoor
-- Piruff Wood
-- Stripped Piruff Log
-- Stripped Piruff Wood
 
-## Plants
+## PLANTS
 - Flowers
 - Ghost Bush
 - Hay Grass
@@ -70,5 +43,3 @@
 - Rose Shrub
 - Tall Grass
 - Thatch Block
-- Thatch Slab
-- Thatch Stairs
