@@ -1,6 +1,6 @@
 # 🧱 LIST OF BLOCKS
 ## DECORATIONS
-- Beds
+- [Beds](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Beds)
 - Flower Pot
 - [Lantern](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Lantern)
 - Tool Blocks
