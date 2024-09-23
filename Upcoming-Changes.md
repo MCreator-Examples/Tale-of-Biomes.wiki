@@ -51,6 +51,7 @@
 ### REMOVED
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 - Removed old biomes.
+- Removed tag support for the Recipe Helper it will be replaced in the future by config files.
 ### NOTES
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
