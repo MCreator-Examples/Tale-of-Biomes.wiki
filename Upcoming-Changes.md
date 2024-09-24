@@ -21,12 +21,13 @@
 - Added Piruff Barrel Inventory
 - Added a feature to make some items spoil over time in barrels.
 - Added inventory space counter to the barrel.
-- Added a new GUI background for the Basic Stone Table.
-- Added support for shift-click crafting for the Basic Stone Table.
-- Added localization GUI title name for the Basic Stone Table
+- Added a new GUI background for the Basic Stone Table, Crafting Table, and Basic Tool Table.
+- Added support for shift-click crafting for the Basic Stone Table, Crafting Table, and Basic Tool Table.
+- Added localization GUI title name for the Basic Stone Table, Crafting Table, and Basic Tool Table.
 - Added a new Recipe Helper icon for the Basic Stone Table
 - Added new button texture for navigating the Recipe Helper.
 - Added an output slot to the Recipe Helper.
+- Added recipes for the Basic Tool Table, Basic Stone Table, and Piruff Stick to the Crafting Table.
 ### CHANGES
 - Changed how the Recipe Helper works with the Basic Stone Table.
 - Reworked procedures and recipes for the Basic Stone Table.
@@ -63,3 +64,5 @@
 - Crops between the growth range and critical range will not grow.
 - Crops between the temperature growth range will grow.
 - Custom beds will now add time rather than set time to keep time progression going.
+### KNOWN ISSUES
+- 
