@@ -1,12 +1,9 @@
-## INDEV
 - ### 📈 [ROAD MAP](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map-Indev)
-- ### 📁 [RELEASES](https://github.com/MCreator-Examples/Tale-of-Biomes/releases)
 
-# 📋 CHANGELOGS
-## 🧪 DEVELOPMENT
+# 🧪 DEVELOPMENT
 You can find upcoming changes below.  
 - [UPCOMING CHANGES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Upcoming-Changes)
-## 📋 FULL RELEASES
+# 📋 FULL RELEASES
 | 🧪 INDEV | ⚙ ALPHA | 🛠 BETA | 💎 RELEASE | 
 | --- | --- | --- | --- |
 | [0.1.0-INDEV](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changes-0.1.0-Indev) | | | |
