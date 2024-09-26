@@ -1,4 +1,7 @@
-### ADDED
+# RELEASE PAGE
+- [GITHUB RELEASE](https://github.com/MCreator-Examples/Tale-of-Biomes/releases/tag/v0.10.0-indev)
+
+# ADDED
 - Added Piruff Sticks, now part of drops for Piruff Leaves.
 - Added crop settings config file and settings.
 - Added basic growth, health and damage mechanics for rice crops through config settings.
@@ -14,7 +17,8 @@
 - Added Piruff Cup, and Piruff Water Cup.
 - Added Piruff Cup to the Basic Tool Table.
 - Added config support for drink/food effects.
-### FIXED
+
+# FIXED
 - Fixed some cases of grass turning to dirt when they should haven't.
 - Fixed Piruff Vines being able to float.
 - Fixed Piruff Leaves not dropping saplings or sticks.
@@ -24,21 +28,25 @@
 - Fixed the issue of wooden sickels not working correctly.
 - Fixed issue where tall grass would not drop loot when broken by hand.
 - Fixed issue with dehydration damage damaging armor items.
-### CHANGES
+
+# CHANGES
 - Changed the creative tab ordering and organized the tabs.
 - Changed grass block plant generation speed.
 - Changed and redesigned the entire temperature system.
 - Changed some function registry names to follow a specific name system.
-### REMOVED
+
+# REMOVED
 - Removed unused loot tables for Rice Crops.
 - Removed tile entity support for Grass Blocks.
 - Removed old temperature procedures, things may have broken.
 - Removed maximum light requirement for crops.
-### KNOWN ISSUES
+
+# KNOWN ISSUES
 - The Volcanic biome has some pre-generation issues regarding features. It may be a Minecraft-related issue.
 - Rice crops are not fully finished.
 - The wind direction is not finished.
-### NOTES
+
+# NOTES
 - Tall grass now has a 1 in 8 chance of dropping rice seeds.
 - Rice crops do not take damage for the first blockstate stage.
 - Moss Carpet now requires a solid top face of the block to be placed.
