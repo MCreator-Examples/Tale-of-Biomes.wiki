@@ -1,3 +1,6 @@
+# RELEASE PAGE
+- [GITHUB RELEASE](https://github.com/MCreator-Examples/Tale-of-Biomes/releases/tag/v0.7.0-indev)
+
 # ADDED
 - Added a new biome called Volcanic.
 - Added Basalt block recipes to the Basic Stone Table.
@@ -10,6 +13,7 @@
 - Added Shale block recipes to the Basic Stone Table.
 - Added tag cycle support for the Basic Tool Table and Basic Stone Table.
 - Added Wooden Piruff tools and tool heads.
+
 # CHANGES
 - Changed procedure names for the Basic Tool Table GUI.
 - Changed textures for Basalt and Polished Basalt.
