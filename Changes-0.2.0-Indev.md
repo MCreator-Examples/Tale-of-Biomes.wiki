@@ -20,11 +20,13 @@
 - Added tag for all Eldenmoor biomes.
 - Added new tall grass features.
 - Added support so when the player sneaks when placing shrubs they will not spread.
+
 # OPTIMIZATIONS
 - Cleaned up workspace folders.
 - Renamed some elements to be more consistent.
 - Optimized some procedures to run a bit more efficiently.
 - Optimized some tag elements to use a global variable.
+
 # FIXES
 - Fixed season starting on day 2 of spring.
 - Fixed lore and action bar text for the Season Device.
@@ -38,6 +40,7 @@
 - Fixed the lack of restriction for growth for shrub blocks.
 - Fixed tall grass dropping wheat seeds, they now drop rice seeds.
 - Fixed possible issue with Piruff floating.
+
 # NOTES
 - Lanterns turn on and off based on the "startTime" and "endTime".
 - Lanterns can be set by right-clicking or shift + right-clicking.
