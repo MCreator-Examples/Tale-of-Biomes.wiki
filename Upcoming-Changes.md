@@ -1,5 +1,4 @@
 # LIST OF CHANGES
-
 ### 💬 OVERVIEW
 Below are changes made to the mod that are not yet published.
 
