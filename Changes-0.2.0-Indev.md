@@ -1,3 +1,6 @@
+# RELEASE PAGE
+- [GITHUB RELEASE](https://github.com/MCreator-Examples/Tale-of-Biomes/releases/tag/v0.2.0-indev)
+
 # ADDED
 - Added Basic Tool Table
 - Added a creative tab for blocks, resources, tools and decorations.
