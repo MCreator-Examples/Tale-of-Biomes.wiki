@@ -1,3 +1,6 @@
+# RELEASE PAGE
+- [GITHUB RELEASE](https://github.com/MCreator-Examples/Tale-of-Biomes/releases/tag/v0.1.0-indev)
+
 # ADDED
 - Added dimension.
 - Added dirt and grass blocks.
