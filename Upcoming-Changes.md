@@ -13,6 +13,7 @@ The planned release date for this update is below.
 | NeoForge | 1.20.6 |
 | MCreator | 2024.2 |
 | Tale of Biomes | 0.11.0-Indev |
+
 # ADDED
 - Added wind direction mechanics back to the mod.
 - Added rice crop dead block states.
@@ -42,6 +43,7 @@ The planned release date for this update is below.
 - Added new button texture for navigating the Recipe Helper.
 - Added an output slot to the Recipe Helper.
 - Added recipes for the Basic Tool Table, Basic Stone Table, and Piruff Stick to the Crafting Table.
+
 # CHANGES
 - Changed how the Recipe Helper works with the Basic Stone Table.
 - Reworked procedures and recipes for the Basic Stone Table.
@@ -54,6 +56,7 @@ The planned release date for this update is below.
 - Cliff feature now generates more efficiently though still has a mild impact on chunk generation time.
 - Prairie Dogs now spawn in plains biomes naturally.
 - Prairie Dogs will now despawn when idling.
+
 # FIXED
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
@@ -63,11 +66,15 @@ The planned release date for this update is below.
 - Fixed custom beds reset the time back to the first day players use them.
 - Fixed kiln recipe crashing when no recipe was valid.
 - Fixed issue with shrubs not generating as much as they should have.
+
 # REMOVED
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 - Removed old biomes.
 - Removed tag support for the Recipe Helper it will be replaced in the future by config files.
 
+# KNOWN ISSUES
+- The Volcanic biome has some pre-generation issues regarding features. It may be a Minecraft-related issue.
+- Rice crops are not fully finished.
 
 # NOTES
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
@@ -80,4 +87,3 @@ The planned release date for this update is below.
 - Crops between the growth range and critical range will not grow.
 - Crops between the temperature growth range will grow.
 - Custom beds will now add time rather than set time to keep time progression going.
-
