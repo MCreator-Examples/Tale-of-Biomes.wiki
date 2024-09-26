@@ -1,3 +1,6 @@
+# RELEASE PAGE
+- [GITHUB RELEASE](https://github.com/MCreator-Examples/Tale-of-Biomes/releases/tag/v0.5.0-indev)
+
 # ADDED
 - Added remainder of the marble blocks.
 - Added new stone materials for Basalt, Marble, and Shale.
@@ -14,13 +17,17 @@
 - Added support for world wind speed for the Season Device.
 - Added weather temperature.
 - Added temperature function.
+
 # REMOVED
 - Removed the temperature overlay.
+
 # CHANGES
 - Temperature procedures no longer run on world or player tick updates.
 - Temperature procedures run every tick via the "minecraft:tick" function tag.
 - The temperature script now runs as a function.
+
 # FIXES
 - Fixed temperature system.
+
 # NOTES
 - Temperature mechanics have been corrected see [this wiki page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Temperature) for more details.
