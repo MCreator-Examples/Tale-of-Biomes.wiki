@@ -5,7 +5,9 @@ Below are changes made to the mod that are not yet published.
 
 ### 🗓 RELEASE DATE
 The planned release date for this update is below.
-- October 6th, 2024
+| Month | Day | Year |
+| --- | --- | --- |
+| October | 6th | 2024 |### 
 
 ### ⚙ RELEASE INFORMATION
 | Platform | Version | 
