@@ -1,0 +1,39 @@
+# ADDED
+- Added dimension.
+- Added dirt and grass blocks.
+- Added grass mechanics.
+- Added aster flowers.
+- Added goldenrod flower.
+- Added wild indigo flower.
+- Added sand and stone blocks.
+- Added fertile soil.
+- Added grassland biomes.
+- Added grassland features.
+- Added grassland shrub biomes.
+- Added flower grassland biome variants.
+- Added pure coal ore.
+- Added silk touch and sticks to bushes.
+- Added gravel and crystal.
+- Added water crystal generation.
+- Added water crystal gem resource.
+- Added water crystal tools.
+- Added piruff logs and leaves.
+- Added piruff trees.
+- Added piruff forests.
+- Added crop weeds.
+- Added weeds and rock mechanics for crops.
+- Added clay and bricks.
+- Added soil mixture mechanics.
+- Added soil pH level and fertility mechanics.
+- Added limestone, cobbled limestone, and quicklime blocks.
+- Added kiln multi-structure crafting station.
+- Added kiln temperature mechanics.
+- Added rice crop stages.
+- Added basic rice crop mechanics.
+- Added rice seeds.
+- Added tilled soil correction, now can be waterlogged for rice crops.
+- Added piruff wood set.
+- Added cut grass mechanics.
+- Added renewable tall grass mechanics.
+- Added new straw resource.
+- Added thatch blocks.
