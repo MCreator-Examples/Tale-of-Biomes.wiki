@@ -1,8 +1,18 @@
-# UPCOMING (October 6th, 2024)
+# LIST OF CHANGES
 
-### OVERVIEW
+### 💬 OVERVIEW
 Below are changes made to the mod that are not yet published.
 
+### 🗓 RELEASE DATE
+The planned release date for this update is below.
+- October 6th, 2024
+
+### ⚙ RELEASE INFORMATION
+| Platform | Version | 
+| --- | --- |
+| NeoForge | 1.20.6 |
+| MCreator | 2024.2 |
+| Tale of Biomes | 0.11.0-Indev |
 # ADDED
 - Added wind direction mechanics back to the mod.
 - Added rice crop dead block states.
@@ -57,6 +67,8 @@ Below are changes made to the mod that are not yet published.
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 - Removed old biomes.
 - Removed tag support for the Recipe Helper it will be replaced in the future by config files.
+
+
 # NOTES
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
@@ -69,6 +81,3 @@ Below are changes made to the mod that are not yet published.
 - Crops between the temperature growth range will grow.
 - Custom beds will now add time rather than set time to keep time progression going.
 
-# KNOWN ISSUES
-- The Volcanic biome has some pre-generation issues regarding features. It may be a Minecraft-related issue.
-- Rice crops are not fully finished.
