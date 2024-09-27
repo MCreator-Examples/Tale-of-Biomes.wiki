@@ -29,12 +29,12 @@ The planned release date for this update is below.
 - Added a new command called /toba run player customSleep command.
 - Added custom bed support for clearing the weather for 1 to 7 days.
 - Added item called Rose Quartz Shards.
-- Added a new crafting station called Crafting Table
+- Added a new crafting station called Crafting Table.
 - Added new ToB Crafting Table recipes for the Basic Tool Table and Basic Stone Table.
 - Added beach feature to Eldenmoor biomes.
-- Added new biomes that specify the dimension name in their registry eg: eldenmoor_grass_plains
-- Added Piruff Barrel
-- Added Piruff Barrel Inventory
+- Added new biomes that specify the dimension name in their registry eg: eldenmoor_grass_plains.
+- Added Piruff Barrel.
+- Added Piruff Barrel Inventory.
 - Added a feature to make some items spoil over time in barrels.
 - Added inventory space counter to the barrel.
 - Added a new GUI background for the Basic Stone Table, Crafting Table, and Basic Tool Table.
@@ -46,6 +46,9 @@ The planned release date for this update is below.
 - Added recipes for the Basic Tool Table, Basic Stone Table, and Piruff Stick to the Crafting Table.
 
 # CHANGES
+- Changed GUI texture for the basic tool and stone tables.
+- Changed textures for copper dust and raw copper ore.
+- Flower pots now import Minecraft textures through models.
 - Changed how the Recipe Helper works with the Basic Stone Table.
 - Reworked procedures and recipes for the Basic Stone Table.
 - Fertile Soil now uses tags for block replacement and biome restrictions.
@@ -72,12 +75,14 @@ The planned release date for this update is below.
 - Removed vanilla recipes for Basic Tool Table and Basic Stone Table
 - Removed old biomes.
 - Removed tag support for the Recipe Helper it will be replaced in the future by config files.
+- Removed Minecraft dirt and flower pot textures.
 
 # KNOWN ISSUES
 - The Volcanic biome has some pre-generation issues regarding features. It may be a Minecraft-related issue.
 - Rice crops are not fully finished.
 
 # NOTES
+- The mod now requires Mo Tool Tiers mod to function.
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
 - Fertile Soil uses tale_of_biomes:eldenmoor/plains for restricted biome generation tags.
