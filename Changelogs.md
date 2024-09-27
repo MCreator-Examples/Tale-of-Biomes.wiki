@@ -1,5 +1,3 @@
-- ### 📈 [ROAD MAP](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Road-Map-Indev)
-
 # 🧪 DEVELOPMENT
 You can find upcoming changes below.  
 - [UPCOMING CHANGES](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Upcoming-Changes)
