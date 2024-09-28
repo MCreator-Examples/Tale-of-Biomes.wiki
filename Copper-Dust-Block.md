@@ -13,56 +13,106 @@ In upcoming updates, Copper Dust Blocks will serve two key purposes:
 
 # ⚙ Properties
 Below are some notable properties of these blocks.
-
-### IN-GAME NAME
-- Impure Copper Dust Block
-- Mixed Copper Dust Block
-- Pure Copper Dust Block
-### LORE TEXT:
-- Notes: Contains Copper Dust!
-- Purity:
-  - Impure
-  - Mixed
-  - Pure
-### RENEWABLE
-- No
-### HARDNESS
-- 0.5
-### RESISTANCE
-- 0.5
-### MATERIAL
-- Sand
-  
-<table width="1000"  height="auto">
-  <tr width="1000"  height="auto">
-    <td width="1000"  height="auto">Test</td>
+<table width="800"  height="auto">
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto"><h3>Property</h3></td>
+    <td width="400"  height="auto"><h3>Data</h3></td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">In-Game Name:</td>
+    <td width="400"  height="auto">
+      <ul>
+        <li>Impure Copper Dust Block</li>
+        <li>Mixed Copper Dust Block</li>
+        <li>Pure Copper Dust Block</li>
+      </ul>    
+    </td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Lore Text:</td>
+    <td width="400"  height="auto">
+      <ul>
+        <li>Notes: Contains Copper Dust!</li>
+        <li> Purity:
+          <ul>
+            <li>Impure</li>
+            <li>Mixed</li>
+            <li>Pure</li>
+          </ul>
+        </li>
+      </ul>    
+    </td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Tool:</td>
+    <td width="400"  height="auto">
+      <ul>
+        <li>Type: Shovel</li>
+        <li>Item Tag: mo_tool_tiers:normal_stone</li>
+        <li>Tool Required: Yes</li>
+      </ul>    
+    </td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Stack Size:</td>
+    <td width="400"  height="auto">64</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Hardness:</td>
+    <td width="400"  height="auto">0.5</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Resistance:</td>
+    <td width="400"  height="auto">0.5</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Material:</td>
+    <td width="400"  height="auto"><a href="https://minecraft.wiki/w/Materials">Sand</a></td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Renewable:</td>
+    <td width="400"  height="auto">No</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Gravity:</td>
+    <td width="400"  height="auto">Yes</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Luminance:</td>
+    <td width="400"  height="auto">No</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Map Color:</td>
+    <td width="400"  height="auto"><a href="https://minecraft.wiki/w/Map_item_format#Color_table">COLOR_ORANGE</a></td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Piston:</td>
+    <td width="400"  height="auto">Push only</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="400"  height="auto">Pathfinding:</td>
+    <td width="400"  height="auto">Blocked</td>
   </tr>
 </table>
-  
-  
-| Setting | Value |
-| --- | --- |
-| In-game name: | Pure Copper Dust Block, Mixed Copper Dust Block, Unpure Copper Dust Block |
-| Lore text: | This block is very compressed! |
-| Airtight | No |
-| Renewable: | No |
-| Material: | [Sand](https://minecraft.wiki/w/Materials) |
-| Hardness: | 0.5 |
-| Resistance: | 0.5 |
-| Tool: | Any |
-| Tool required: | False |
-| Luminance: | No |
-| Gravity: | Yes |
-| Map color: | [COLOR_ORANGE](https://minecraft.wiki/w/Map_item_format#Color_table) |
-| Piston: | Push only |
-| AI pathfinding: | Blocked |
-| Max stack size: | 64 |
-
+ 
 # 🔖 Minecraft Tags
-| Type | Tag | Use |
-| --- | --- | --- |
-| Block/Item | neoforge:dust_blocks | Mainly cross-mod support for other mods. |
-| Block/Item | neoforge:dust_blocks/copper | For some mechanics and cross-mod support. |
+<table width="800"  height="auto">
+  <tr width="800"  height="auto">
+    <td width="250"  height="auto"><h3>Scope</h3></td>
+    <td width="250"  height="auto"><h3>Tag<h3></td>
+    <td width="300"  height="auto"><h3>Notes</h3></td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="250"  height="auto">Block/Item</td>
+    <td width="250"  height="auto">neoforge:ores/dust</td>
+    <td width="300"  height="auto">Cross-mod support for other mods.</td>
+  </tr>
+  <tr width="800"  height="auto">
+    <td width="250"  height="auto">Block/Item</td>
+    <td width="250"  height="auto">neoforge:ores/dust/copper</td>
+    <td width="300"  height="auto">Cross-mod support for other mods.</td>
+  </tr>
+</table>
 
 # 🔗 Related Pages
 - [Copper](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper)
