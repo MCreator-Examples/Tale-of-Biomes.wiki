@@ -1,25 +1,45 @@
-> [!NOTE]
-> ## 🚧 Work In Progress
-> This page is in development, pages may not be made yet.  
-> The information provided is based on the [Development Discussions Tab.](https://github.com/MCreator-Examples/Tale-of-Biomes/discussions/categories/development)
-
 # 🎨 Textures
 | Pure Copper Dust Block | Mixed Copper Dust Block | Unpure Copper Dust Block | 
 | --- | --- | --- |
 | ![wiki_pure_copper_dust_block_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/d34d9fca-6d72-4765-bc7a-dbdd83ed323e) | ![wiki_mixed_copper_dust_block_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/26fac5ed-4200-4f4d-88a8-2e01f2e03f39) | ![wiki_unpure_copper_dust_block_160](https://github.com/MCreator-Examples/Tale-of-Biomes/assets/47284617/c361c862-81ce-44fe-bf95-f83a4779c3c4) |
 
 # 💬 Overview
-This is a sub-page for the [Copper Page](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper).  
-The main use for mineral dust blocks is to store the dust in a compact form for item compression.  
-It can also act as a decoration block for builds in Eldenmoor.
+Copper Dust Blocks are currently only accessible in Creative Mode, but they have exciting future functionality planned. These blocks behave similarly to sand, meaning they are affected by gravity and will fall if unsupported.
 
-# 🧪 Planned Features
-## Obtaining
-Currently, it's only possible to obtain the block in creative mode.  
-There will be plans to add a ``Fueled Compressor`` which can compact dust into block form.  
-It will then be possible to put it through a ``Fueled Grinder`` to grind it back into items.  
+In upcoming updates, Copper Dust Blocks will serve two key purposes:
+
+- Compressed Storage: They will act as a compact way to store large quantities of copper dust items, providing efficient storage solutions.
+- Crafting Component: Players will be able to smelt Copper Dust Blocks into solid Copper Blocks using a Blast Furnace, creating a streamlined method for transforming raw materials into usable resources.
 
 # ⚙ Properties
+Below are some notable properties of these blocks.
+
+### IN-GAME NAME
+- Impure Copper Dust Block
+- Mixed Copper Dust Block
+- Pure Copper Dust Block
+### LORE TEXT:
+- Notes: Contains Copper Dust!
+- Purity:
+  - Impure
+  - Mixed
+  - Pure
+### RENEWABLE
+- No
+### HARDNESS
+- 0.5
+### RESISTANCE
+- 0.5
+### MATERIAL
+- Sand
+  
+<table width="1000"  height="auto">
+  <tr width="1000"  height="auto">
+    <td width="1000"  height="auto">Test</td>
+  </tr>
+</table>
+  
+  
 | Setting | Value |
 | --- | --- |
 | In-game name: | Pure Copper Dust Block, Mixed Copper Dust Block, Unpure Copper Dust Block |
