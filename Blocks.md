@@ -15,6 +15,10 @@
 - Shale Blocks
 - Stone Blocks
 
+## ORES
+- [Copper Dust Block](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Copper-Dust-Block)
+- [Raw Copper Block](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Raw-Copper-Block)
+
 ## SOIL
 - Clay
 - Dirt
