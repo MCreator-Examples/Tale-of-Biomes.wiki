@@ -44,6 +44,8 @@ The planned release date for this update is below.
 - Added new button texture for navigating the Recipe Helper.
 - Added an output slot to the Recipe Helper.
 - Added recipes for the Basic Tool Table, Basic Stone Table, and Piruff Stick to the Crafting Table.
+- Added brick recipe to the kiln, it's now possible to smelt clay_block to make bricks.
+- Added Pure, Mixed, and Imprue raw copper ore blocks.
 
 # CHANGES
 - Changed GUI texture for the basic tool and stone tables.
@@ -62,6 +64,7 @@ The planned release date for this update is below.
 - Prairie Dogs will now despawn when idling.
 
 # FIXED
+- Fixed kiln config not resetting correctly when the reset variable is set to true.
 - Fixed wind direction not being added to the world. Existing worlds were also fixed.
 - Fixed generation issue in some biomes for tall grass.
 - Fixed issue with rice crop light damage script.
