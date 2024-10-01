@@ -16,6 +16,7 @@ The planned release date for this update is below.
 | Tale of Biomes | 0.11.0-Indev |
 
 # ADDED
+- Added Eldenmoor Ocean biome, to help with inland biome placement.
 - Added wind direction mechanics back to the mod.
 - Added rice crop dead block states.
 - Added weed and stone block state variations to rice crops.
