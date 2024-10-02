@@ -63,6 +63,7 @@ The planned release date for this update is below.
 - Cliff feature now generates more efficiently though still has a mild impact on chunk generation time.
 - Prairie Dogs now spawn in plains biomes naturally.
 - Prairie Dogs will now despawn when idling.
+- Piruff Vines now can be placed on any block with a solid bottom face.
 
 # FIXED
 - Fixed kiln config not resetting correctly when the reset variable is set to true.
