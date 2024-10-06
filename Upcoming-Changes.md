@@ -15,6 +15,6 @@ The planned release date for this update is below.
 | MCreator | ??? |
 | Tale of Biomes | 0.12.0-Indev |
 
-### CHANGES
+# CHANGES
 - Changed Wild Piruff Carrot blocks to spread more randomly.
 - Changed Wild Piruff Carrot blocks to have a larger bounding box.
