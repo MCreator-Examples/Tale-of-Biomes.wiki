@@ -6,11 +6,15 @@ Below are changes made to the mod that are not yet published.
 The planned release date for this update is below.
 | Month | Day | Year |
 | --- | --- | --- |
-| October | 6th | 2024 |### 
+| November | 3rd | 2024 | 
 
 ### ⚙ RELEASE INFORMATION
 | Platform | Version | 
 | --- | --- |
-| NeoForge | 1.20.6 |
-| MCreator | 2024.2 |
-| Tale of Biomes | 0.11.0-Indev |
+| NeoForge | ??? |
+| MCreator | ??? |
+| Tale of Biomes | 0.12.0-Indev |
+
+### CHANGES
+- Changed Wild Piruff Carrot blocks to spread more randomly.
+- Changed Wild Piruff Carrot blocks to have a larger bounding box.
