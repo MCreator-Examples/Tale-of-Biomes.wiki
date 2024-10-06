@@ -14,4 +14,4 @@ You can find upcoming changes below.
 | [0.8.0-INDEV](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changes-0.8.0-Indev) | | | |
 | [0.9.0-INDEV](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changes-0.9.0-Indev) | | | |
 | [0.10.0-INDEV](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changes-0.10.0-Indev) | | | |
-| | | | |
+| [0.11.0-INDEV](https://github.com/MCreator-Examples/Tale-of-Biomes/wiki/Changes-0.11.0-Indev) | | | |
