@@ -47,6 +47,8 @@ The planned release date for this update is below.
 - Added recipes for the Basic Tool Table, Basic Stone Table, and Piruff Stick to the Crafting Table.
 - Added brick recipe to the kiln, it's now possible to smelt clay_block to make bricks.
 - Added Pure, Mixed, and Imprue raw copper ore blocks.
+- Added new food called Piruff Carrot
+- Added new wild plant called Wild Piruff Carrots
 
 # CHANGES
 - Changed GUI texture for the basic tool and stone tables.
@@ -87,6 +89,7 @@ The planned release date for this update is below.
 - Rice crops are not fully finished.
 
 # NOTES
+- Wild Piruff Carrots drops 1 to 3 Piruff Carrot items and is affected by silk touch and fortune.
 - The mod now requires Mo Tool Tiers mod to function.
 - Improved chunk-generating time a bit in the Eldenmoro dimension.
 - Crafting recipes are the same as before for the Basic Tool Table and Basic Stone Table.
