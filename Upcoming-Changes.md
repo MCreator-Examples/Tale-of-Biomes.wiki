@@ -18,3 +18,8 @@ The planned release date for this update is below.
 # CHANGES
 - Changed Wild Piruff Carrot blocks to spread more randomly.
 - Changed Wild Piruff Carrot blocks to have a larger bounding box.
+
+# FIXES
+- Fixed a Piruff Tree generating above terrain in some cases.
+- Fixed cliff generating placing stone on the surface in some cases.
+- Fixed Piruff trees generating rarely in forest and wood biomes.
